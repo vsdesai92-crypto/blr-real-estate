@@ -1,46 +1,99 @@
 # blr-real-estate
 
-A market-watch tracker for residential real estate in North Bangalore. It collects listings and project data every week and shows them on a web dashboard, so price trends can be followed over time.
+A market-watch tracker for residential real estate in North Bangalore. It collects RERA project data every week and shows it, together with listing prices, on a web dashboard, so the market can be followed over time.
+
+**Dashboard:** https://vsdesai92-crypto.github.io/blr-real-estate/
 
 ## Goal
 
-Watch the market. This is not a buying tool: there is no budget, shortlist or EMI planning, only what is being sold, where, and at what price.
+Watch the market. This is not a buying tool: there is no budget, shortlist or EMI planning, only what is being built and sold, where, and at what price.
 
 ## Scope
 
-**Areas**
-- North Bangalore (e.g. Hebbal, Yelahanka, Thanisandra, Jakkur)
-- North-West Bangalore (e.g. Yeshwanthpur, Peenya, Jalahalli, Hesaraghatta Road)
-- Devanahalli and the airport corridor
+**Zones and areas.** Projects are grouped into three zones and, within them, areas based on the hobli in the RERA address (with a place-name fallback):
 
-**Property types**
-- Apartments (resale and under construction)
-- Plots
-- Villas and independent houses
+| Zone | Areas |
+|---|---|
+| North | Yelahanka (incl. Jakkur, Thanisandra, Kogilu), Jala (incl. Bagalur, Aerospace Park), Kasaba (Hebbal, Nagavara, Hennur), Bidarahalli |
+| North-West | Yeshwanthpur (incl. Peenya, Jalahalli, Dasarahalli), Dasanapura, Hesaraghatta, Nelamangala, Doddaballapura |
+| Devanahalli | Devanahalli Kasaba, Kundana, Vijayapura, Channarayapatna |
 
-Rentals are out of scope.
+The taluks covered are Bengaluru North, Yelahanka, Devanahalli, Nelamangala and Doddaballapura. The mapping lives in [config/areas.json](config/areas.json) and can be edited.
 
-## What it tracks
+**Property types:** apartments, villas and independent houses (RERA "Residential/Group Housing"), and plots (RERA "Plotted Development"). Mixed and commercial projects are available in the dashboard's type filter. Rentals are out of scope.
 
-1. **Listings**: individual properties with price, size, price per sq ft, locality, builder, property type and the date first and last seen.
-2. **Locality price trends**: median price per sq ft by locality and property type, week by week.
-3. **Builder projects and RERA**: projects in the area with their Karnataka RERA registration, promoter, possession date and status.
+## What the dashboard shows
+
+- **Summary tiles:** projects, new RERA registrations and homes launched in the last 12 months, projects past their proposed completion date, listings tracked.
+- **New RERA registrations per quarter**, by zone, for the last 5 years.
+- **Listing price per sq ft:** median asking price per month, by zone.
+- **RERA projects table:** builder, area and village, type and stage, registration and completion dates, units or plots, land, project cost, complaints, with a link to each project's full RERA details.
+- **Listings table.**
+
+Every view follows the zone, area, type and search filters.
 
 ## Data
 
-- About 95% is collected automatically, 5% added by hand (for listings or details the collectors miss).
-- **Karnataka RERA** (public government data) is the first source.
-- **Property listing sites** are added one at a time, only after checking that each site's terms allow automated collection and that it can be reached from GitHub's servers.
-- Collection runs **weekly**.
+| Source | How | Status |
+|---|---|---|
+| Karnataka RERA | [karnataka-rera-projects](https://github.com/Vonter/karnataka-rera-projects) by Vonter, which republishes the [Karnataka RERA portal](https://rera.karnataka.gov.in/) | Collected weekly |
+| Listings, by hand | Rows in [data/listings/manual.csv](data/listings/manual.csv) | Ready to use |
+| Listings, from property sites | One collector per site, writing its own CSV to `data/listings/` | Not built yet: each site's terms must be checked first |
 
-Because this repository is public, all collected data and the dashboard are public too.
+RERA has no sale prices, so the price chart depends on listings.
+
+### Adding a listing by hand
+
+Add a row to `data/listings/manual.csv` and push. Columns:
+
+| Column | Example | Notes |
+|---|---|---|
+| `date_seen` | `2026-12-18` | Required, YYYY-MM-DD |
+| `zone` | `North` | North, North-West or Devanahalli; filled from RERA if `rera_reg` is given |
+| `area` | `Yelahanka` | As in the dashboard's area list |
+| `locality` | `Thanisandra` | Free text |
+| `type` | `Apartment` | Apartment, Plot, Villa or House |
+| `title` | `3BHK, 1,650 sq ft, Tower B` | |
+| `builder` | | |
+| `price_inr` | `14500000` | Asking price in rupees |
+| `size_sqft` | `1650` | Super built-up for flats, plot area for plots |
+| `rera_reg` | `PRM/KA/RERA/...` | Optional; links the listing to its RERA project |
+| `source` | `manual` | |
+| `url` | | |
+| `notes` | | |
 
 ## How it runs
 
-- **Collection**: a scheduled GitHub Actions workflow runs the collectors once a week and commits the new data to the repo.
-- **Dashboard**: a static web page on GitHub Pages with tables, filters and charts for listings, locality trends and RERA projects.
-- **Manual entries**: a data file in the repo that is merged with the collected data.
+- **Every Monday at 09:00 IST**, and on every push to `main`, the [workflow](.github/workflows/update.yml) collects RERA data, commits any changes to `data/`, builds the dashboard data and publishes `site/` to GitHub Pages. It can also be run by hand from the Actions tab.
+- Everything is plain Python 3 with no extra packages, and a static HTML/JS page.
 
-## Status
+### Running it locally
 
-Planning. Nothing is built yet.
+```bash
+python3 scripts/collect_rera.py
+python3 scripts/build_site.py
+python3 -m http.server 8765 --directory site
+```
+
+Then open http://localhost:8765.
+
+## Files
+
+```
+config/areas.json          taluks, hoblis, zones and place-name fallbacks
+scripts/collect_rera.py    downloads and filters RERA projects -> data/rera_projects.json
+scripts/build_site.py      merges RERA and listings -> site/data.json
+data/rera_projects.json    the filtered RERA projects (updated weekly)
+data/listings/*.csv        listings (manual.csv, plus one file per future collector)
+site/                      the dashboard
+```
+
+## Notes and limitations
+
+- About 1 in 8 projects cannot be placed in an area from its address and shows as "Other (taluk)".
+- "Past proposed completion" means RERA's latest completion date has passed and the project is not marked Completed. Many of these are finished but not updated on RERA.
+- Unit counts are missing for many RERA projects, so "homes launched" undercounts.
+
+## License
+
+RERA data comes from [karnataka-rera-projects](https://github.com/Vonter/karnataka-rera-projects) under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); some contents are copyright Karnataka RERA. The derived data in `data/` and on the dashboard is offered under the ODbL as well.

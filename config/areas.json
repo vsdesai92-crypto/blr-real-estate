@@ -1,0 +1,42 @@
+{
+  "_comment": "Which RERA projects count as 'ours' and how they are grouped. Taluks select projects; hobli (from the address) sets the area and zone. Edit freely.",
+  "taluks": {
+    "Bengaluru North": "North",
+    "Yelahanka": "North",
+    "Devanahalli": "Devanahalli",
+    "Nelamangala": "North-West",
+    "Doddaballapura": "North-West"
+  },
+  "hoblis": {
+    "Yelahanka":        {"zone": "North",       "aliases": ["Yelahanka", "Yalahanka", "Yelhanka"]},
+    "Jala":             {"zone": "North",       "aliases": ["Jala"]},
+    "Bidarahalli":      {"zone": "North",       "aliases": ["Bidarahalli"]},
+    "Kasaba (Bengaluru North)": {"zone": "North", "aliases": ["Kasaba"], "taluk": "Bengaluru North"},
+    "Hesaraghatta":     {"zone": "North-West",  "aliases": ["Hesaraghatta", "Hesaragatta", "Hesarghatta", "Hesargatta", "Hesaraghatta-2"]},
+    "Yeshwanthpur":     {"zone": "North-West",  "aliases": ["Yeshwanthpur", "Yeshwanthapura", "Yeshwanthpura", "Yeshwantpura", "Yeshwawantapura", "Yeshwanthapur", "Yeshwantpur"]},
+    "Dasanapura":       {"zone": "North-West",  "aliases": ["Dasanapura", "Dasanpura"]},
+    "Kasaba (Nelamangala)": {"zone": "North-West", "aliases": ["Kasaba"], "taluk": "Nelamangala"},
+    "Kasaba (Doddaballapura)": {"zone": "North-West", "aliases": ["Kasaba"], "taluk": "Doddaballapura"},
+    "Tubagere":         {"zone": "North-West",  "aliases": ["Tubagere", "Thubagere"]},
+    "Madhure":          {"zone": "North-West",  "aliases": ["Madhure", "Madure"]},
+    "Sasalu":           {"zone": "North-West",  "aliases": ["Sasalu"]},
+    "Kasaba (Devanahalli)": {"zone": "Devanahalli", "aliases": ["Kasaba"], "taluk": "Devanahalli"},
+    "Kundana":          {"zone": "Devanahalli", "aliases": ["Kundana"]},
+    "Vijayapura":       {"zone": "Devanahalli", "aliases": ["Vijayapura"]},
+    "Channarayapatna":  {"zone": "Devanahalli", "aliases": ["Channarayapatna", "Channarayapattana", "Chanarayapattana"]}
+  },
+  "_comment_exclude": "Hoblis that belong to other parts of the city; projects tagged with them are dropped.",
+  "exclude_hoblis": ["Varthur", "K.R.Puram", "Krishnarajapuram", "Uttarahalli", "Kengeri", "Puram", "Sarjapura", "Begur", "Attibele"],
+  "_comment_bbox": "Projects with coordinates outside this box are dropped (catches mis-filed central/south projects).",
+  "bbox": {"min_lat": 13.00, "max_lat": 13.45, "min_lon": 77.30, "max_lon": 77.80},
+  "_comment_keywords": "Fallback when the address names no known hobli: the first place name found in the address picks the area. Specific names first, taluk-wide names last.",
+  "keywords": [
+    ["Aerospace", "Jala"], ["Hitech", "Jala"], ["Bagalur", "Jala"], ["Baglur", "Jala"], ["Chikkajala", "Jala"], ["Hunasamaranahalli", "Jala"], ["Bettahalasur", "Jala"],
+    ["Hebbal", "Kasaba (Bengaluru North)"], ["Nagavara", "Kasaba (Bengaluru North)"], ["Hennur", "Kasaba (Bengaluru North)"], ["Kothanur", "Kasaba (Bengaluru North)"], ["Kothunuru", "Kasaba (Bengaluru North)"],
+    ["Thanisandra", "Yelahanka"], ["Tanisandra", "Yelahanka"], ["Jakkur", "Yelahanka"], ["Rachenahalli", "Yelahanka"], ["Sampigehalli", "Yelahanka"], ["Amruthahalli", "Yelahanka"], ["Byatarayanapura", "Yelahanka"], ["Kodigehalli", "Yelahanka"], ["Vidyaranyapura", "Yelahanka"], ["Chikkabettahalli", "Yelahanka"], ["Kogilu", "Yelahanka"], ["Attur", "Yelahanka"], ["Ananthapura", "Yelahanka"], ["Puttenahalli", "Yelahanka"], ["Avalahalli", "Yelahanka"], ["Chokkanahalli", "Yelahanka"],
+    ["Hesaraghatta", "Hesaraghatta"], ["Hesaragatta", "Hesaraghatta"], ["Hesarghatta", "Hesaraghatta"],
+    ["Yeshwanthpur", "Yeshwanthpur"], ["Yeshwantpur", "Yeshwanthpur"], ["Peenya", "Yeshwanthpur"], ["Jalahalli", "Yeshwanthpur"], ["Dasarahalli", "Yeshwanthpur"], ["Mathikere", "Yeshwanthpur"], ["Nagasandra", "Yeshwanthpur"], ["Chikkabanavara", "Yeshwanthpur"], ["Herohalli", "Yeshwanthpur"], ["Tumkur Road", "Yeshwanthpur"], ["Tumkur Main Road", "Yeshwanthpur"],
+    ["Akkalenahalli", "Kasaba (Devanahalli)"], ["Akalenahalli", "Kasaba (Devanahalli)"], ["Mallenahalli", "Kasaba (Devanahalli)"],
+    ["Yelahanka", "Yelahanka"], ["Yalahanka", "Yelahanka"], ["Devanahalli", "Kasaba (Devanahalli)"], ["Nelamangala", "Kasaba (Nelamangala)"], ["Doddaballapur", "Kasaba (Doddaballapura)"]
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>North Bangalore real estate tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="page-head">
+    <div>
+      <h1>North Bangalore real estate tracker</h1>
+      <p class="sub">North, North-West Bangalore and Devanahalli: RERA projects, new launches and listing prices.</p>
+    </div>
+    <p class="meta" id="meta">Loading…</p>
+  </header>
+
+  <section class="filters" aria-label="Filters">
+    <label>Zone <select id="f-zone"></select></label>
+    <label>Area <select id="f-area"></select></label>
+    <label>Type <select id="f-type"></select></label>
+    <label class="grow">Search <input id="f-q" type="search" placeholder="Project, builder, village, RERA no."></label>
+  </section>
+
+  <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>New RERA registrations per quarter</h2>
+        <p class="sub">Projects approved by Karnataka RERA, last 5 years, by zone.</p>
+      </div>
+      <button class="ghost" data-toggle="launch-table">Show table</button>
+    </div>
+    <div class="legend" id="launch-legend"></div>
+    <div class="chart" id="launch-chart"></div>
+    <div class="table-wrap hidden" id="launch-table"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>Listing price per sq ft</h2>
+        <p class="sub">Median asking price per sq ft by month, by zone, from tracked listings.</p>
+      </div>
+      <button class="ghost" data-toggle="price-table">Show table</button>
+    </div>
+    <div class="legend" id="price-legend"></div>
+    <div class="chart" id="price-chart"></div>
+    <div class="table-wrap hidden" id="price-table"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>RERA projects</h2>
+        <p class="sub" id="proj-count"></p>
+      </div>
+      <label class="check"><input type="checkbox" id="f-due"> Only past proposed completion</label>
+    </div>
+    <div class="table-wrap scroll" id="proj-table"></div>
+    <button class="ghost more hidden" id="proj-more">Show more</button>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h2>Listings</h2>
+        <p class="sub" id="list-count"></p>
+      </div>
+    </div>
+    <div class="table-wrap scroll" id="list-table"></div>
+  </section>
+
+  <footer class="foot">
+    <p>RERA data: <a id="src-link" href="https://github.com/Vonter/karnataka-rera-projects">karnataka-rera-projects</a> by Vonter, sourced from the <a href="https://rera.karnataka.gov.in/">Karnataka RERA portal</a>, used under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. The data derived here is also offered under the ODbL.</p>
+    <p>"Past proposed completion" means the latest completion date on RERA has passed and the project is not marked Completed. Many such projects are finished but not updated on RERA.</p>
+  </footer>
+<div class="tooltip" id="tooltip" role="status" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Built by scripts/build_site.py (in CI before publishing)
+site/data.json
+__pycache__/
+.DS_Store
