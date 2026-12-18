@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RERA = ROOT / "data" / "rera_projects.json"
 LISTINGS_DIR = ROOT / "data" / "listings"
+LOCALITY_PRICES = ROOT / "data" / "locality_prices.csv"
 OUT = ROOT / "site" / "data.json"
 
 TYPES = {"apartment": "Apartment", "flat": "Apartment", "plot": "Plot", "site": "Plot",
@@ -102,6 +103,21 @@ def price_trends(listings: list[dict]) -> list[dict]:
             for (m, z, a, t), v in sorted(groups.items(), key=lambda kv: tuple(str(x) for x in kv[0]))]
 
 
+def load_locality_prices() -> list[dict]:
+    if not LOCALITY_PRICES.exists():
+        return []
+    out = []
+    with LOCALITY_PRICES.open(newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            avg = to_float(r.get("avg_per_sqft"))
+            if not avg:
+                continue
+            out.append({"q": r["quarter"], "loc": r["locality"], "zone": r["zone"], "area": r["area"], "type": r["type"],
+                        "avg": round(avg), "low": round(to_float(r["low_per_sqft"]) or 0) or None,
+                        "high": round(to_float(r["high_per_sqft"]) or 0) or None})
+    return out
+
+
 def main() -> int:
     rera = json.loads(RERA.read_text())
     projects = rera["projects"]
@@ -123,8 +139,10 @@ def main() -> int:
         "listings": listings,
         "rera_trends": rera_trends(projects),
         "price_trends": price_trends(listings),
+        "locality_prices": load_locality_prices(),
     }, separators=(",", ":"), ensure_ascii=False))
-    print(f"site/data.json: {len(projects)} projects, {len(listings)} listings, {len(problems)} skipped")
+    print(f"site/data.json: {len(projects)} projects, {len(listings)} listings, {len(problems)} skipped, "
+          f"{len(load_locality_prices())} locality price points")
     return 0
 
 

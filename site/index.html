@@ -79,12 +79,23 @@
 
     <section class="card">
       <div class="card-head">
-        <h2>Asking price <span class="unit">₹ / sq ft, monthly median</span></h2>
-        <button class="text-btn" data-toggle="price-table" type="button">Table</button>
+        <h2>Asking price <span class="unit">₹ / sq ft, quarterly</span></h2>
+        <div class="head-tools">
+          <div class="seg" id="ptype" role="radiogroup" aria-label="Property type for prices"></div>
+          <button class="text-btn" data-toggle="price-table" type="button">Table</button>
+        </div>
       </div>
       <div class="legend" id="price-legend"></div>
       <div class="chart" id="price-chart"></div>
       <div class="table-wrap hidden" id="price-table"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Localities <span class="unit" id="loc-count"></span></h2>
+        <label class="field sort"><span class="sr-only">Sort localities by</span><select id="loc-sort"></select></label>
+      </div>
+      <div id="loc-list"></div>
     </section>
 
     <section class="card">
@@ -108,7 +119,7 @@
   </main>
 
   <footer class="foot">
-    <p>RERA data: <a href="https://github.com/Vonter/karnataka-rera-projects">karnataka-rera-projects</a> by Vonter, from the <a href="https://rera.karnataka.gov.in/">Karnataka RERA portal</a>, under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>; derived data also ODbL. <a href="https://github.com/vsdesai92-crypto/blr-real-estate">Source</a></p>
+    <p>RERA data: <a href="https://github.com/Vonter/karnataka-rera-projects">karnataka-rera-projects</a> by Vonter, from the <a href="https://rera.karnataka.gov.in/">Karnataka RERA portal</a>, under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>; derived data also ODbL. Asking prices: <a href="https://www.magicbricks.com/Property-Rates-Trends/ALL-RESIDENTIAL-rates-in-Bangalore">Magicbricks Property Rates &amp; Price Trends</a>, locality averages. <a href="https://github.com/vsdesai92-crypto/blr-real-estate">Source</a></p>
   </footer>
   <div class="tooltip" id="tooltip" role="status" hidden></div>
 </div>

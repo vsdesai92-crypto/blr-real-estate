@@ -35,6 +35,11 @@ jobs:
       - name: Collect RERA projects
         run: python scripts/collect_rera.py
 
+      - name: Collect locality asking prices
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python scripts/collect_locality_prices.py
+
       - name: Build dashboard data
         run: python scripts/build_site.py
 

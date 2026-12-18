@@ -15,7 +15,7 @@ const LISTING_TYPE = { "Residential/Group Housing": ["Apartment", "Villa / house
 const PAGE = 50;
 const CARD_BREAK = 720;
 
-const state = { zone: "all", area: "all", type: "residential", q: "", due: false,
+const state = { zone: "all", area: "all", type: "residential", q: "", due: false, ptype: "Apartment", locSort: "price",
                 projSort: ["registered", -1], listSort: ["date_seen", -1], projShown: PAGE };
 let DATA = null;
 
@@ -31,7 +31,7 @@ function fmtINR(v) {
   if (v >= 1e5) return "₹" + (v / 1e5).toLocaleString("en-IN", { maximumFractionDigits: 1 }) + " L";
   return "₹" + fmtInt.format(Math.round(v));
 }
-const shortArea = (a) => a.replace("Bengaluru North", "BLR North").replace(/^Kasaba \((.+)\)$/, "$1 town").replace(/^Other \((.+)\)$/, "Other, $1");
+const shortArea = (a) => a.replace("Kasaba (Bengaluru North)", "Hebbal–Hennur").replace("Bengaluru North", "BLR North").replace(/^Kasaba \((.+)\)$/, "$1 town").replace(/^Other \((.+)\)$/, "Other, $1");
 
 function el(tag, attrs = {}, ...kids) {
   const n = document.createElement(tag);
@@ -99,6 +99,19 @@ function filteredListings() {
     textMatches(l, ["title", "builder", "locality", "rera_reg", "notes", "area"]));
 }
 
+function filteredLocPrices(type = state.ptype) {
+  return (DATA.locality_prices || []).filter((r) =>
+    r.type === type &&
+    (state.zone === "all" || r.zone === state.zone) &&
+    (state.area === "all" || r.area === state.area) &&
+    (!state.q || [r.loc, r.area].some((f) => f.toLowerCase().includes(state.q.toLowerCase()))));
+}
+const PTYPES = [["Apartment", "Apartments"], ["Plot", "Plots"], ["House", "Houses"]];
+const qLabel = (q) => { const [y, n] = q.split("-Q"); return `Q${n} ${y}`; };
+const qShort = (q) => { const [y, n] = q.split("-Q"); return `Q${n} '${y.slice(2)}`; };
+const pct = (a, b) => (a && b ? ((a - b) / b) * 100 : null);
+const fmtPct = (v) => (v == null ? "–" : `${v > 0 ? "▲" : v < 0 ? "▼" : ""} ${Math.abs(v).toFixed(1)}%`);
+
 /* ---------- filters UI ---------- */
 function fillSelect(sel, options, value) {
   sel.replaceChildren(...options.map(([v, label]) => el("option", { value: v, text: label })));
@@ -133,7 +146,14 @@ function setupFilters() {
   fillSelect($("proj-sort"), PROJ_SORTS, state.projSort.join("|"));
   refreshAreaOptions();
   $("f-area").addEventListener("change", (e) => { state.area = e.target.value; render(); });
-  $("f-type").addEventListener("change", (e) => { state.type = e.target.value; render(); });
+  $("f-type").addEventListener("change", (e) => {
+    state.type = e.target.value;
+    if (state.type === "Plotted Development") state.ptype = "Plot";
+    else if (state.type === "Residential/Group Housing" && state.ptype === "Plot") state.ptype = "Apartment";
+    render();
+  });
+  fillSelect($("loc-sort"), [["price", "Highest price"], ["change", "Biggest 1-yr rise"], ["name", "Name A–Z"]], state.locSort);
+  $("loc-sort").addEventListener("change", (e) => { state.locSort = e.target.value; renderLocalities(); });
   let t;
   $("f-q").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 180); });
   $("f-due").addEventListener("change", (e) => { state.due = e.target.checked; state.projShown = PAGE; renderProjects(); });
@@ -224,10 +244,15 @@ function renderTiles(projects) {
   const due = projects.filter((p) => p.past_due).length;
   const qs = quarterList(12), qc = new Map(qs.map((q) => [q, 0]));
   for (const p of approved) if (p.registered) { const q = quarterOf(p.registered); if (qc.has(q)) qc.set(q, qc.get(q) + 1); }
-  const listings = filteredListings().filter((l) => l.price_per_sqft);
-  const lastMonth = listings.map((l) => l.month).sort().pop();
-  const latest = lastMonth ? listings.filter((l) => l.month === lastMonth) : [];
-  const ppsNow = latest.length ? median(latest.map((l) => l.price_per_sqft)) : null;
+  const lp = filteredLocPrices();
+  const pq = [...new Set(lp.map((r) => r.q))].sort();
+  const lastQ = pq[pq.length - 1], prevQ = pq[pq.length - 2];
+  const ppsNow = lastQ ? median(lp.filter((r) => r.q === lastQ).map((r) => r.avg)) : null;
+  // Quarter-on-quarter change compares only localities priced in both quarters.
+  const prevBy = new Map(lp.filter((r) => r.q === prevQ).map((r) => [r.loc, r.avg]));
+  const both = lp.filter((r) => r.q === lastQ && prevBy.has(r.loc));
+  const ppsPrev = both.length ? median(both.map((r) => prevBy.get(r.loc))) * (ppsNow / median(both.map((r) => r.avg))) : null;
+  const ptypeName = PTYPES.find((t) => t[0] === state.ptype)[1].toLowerCase();
 
   const mix = state.zone === "all"
     ? ZONES.map((z) => [z, projects.filter((p) => p.zone === z).length, zoneColor(z)])
@@ -245,8 +270,8 @@ function renderTiles(projects) {
     tile("Homes launched, 12 mo", val(fmtInt.format(units), "units"), el("div", { class: "note", text: `+ ${fmtInt.format(plots)} plots` })),
     tile("Past due", val(fmtInt.format(due), projects.length ? `${Math.round((due / projects.length) * 100)}%` : ""),
       el("div", { class: "note", text: "past RERA completion date" }), due ? "alert" : ""),
-    tile("Asking price", val(ppsNow ? "₹" + fmtInt.format(Math.round(ppsNow)) : "–", ppsNow ? "/ sq ft" : ""),
-      el("div", { class: "note", text: ppsNow ? `median, ${latest.length} listings` : "no listings yet" })),
+    tile("Asking price, " + ptypeName, val(ppsNow ? "₹" + fmtInt.format(Math.round(ppsNow)) : "–", ppsNow ? "/ sq ft" : ""),
+      el("div", { class: "note", text: ppsNow ? `${fmtPct(pct(ppsNow, ppsPrev))} vs last quarter · ${qLabel(lastQ)}` : "no price data" })),
   );
 }
 
@@ -346,80 +371,131 @@ function renderAreaChart(projects) {
   box.replaceChildren(svg);
 }
 
-/* ---------- chart: price per sq ft ---------- */
-function renderPriceChart(listings) {
+/* ---------- asking price: trend by zone ---------- */
+function renderPtypeSeg() {
+  $("ptype").replaceChildren(...PTYPES.map(([v, label]) => {
+    const has = (DATA.locality_prices || []).some((r) => r.type === v);
+    const b = el("button", { type: "button", role: "radio", "aria-checked": String(state.ptype === v), disabled: has ? null : "" }, label);
+    b.addEventListener("click", () => { state.ptype = v; render(false); });
+    return b;
+  }));
+}
+function renderPriceTrend() {
+  renderPtypeSeg();
   const box = $("price-chart");
-  const zones = state.zone === "all" ? ZONES : [state.zone];
-  const byKey = new Map();
-  for (const l of listings) {
-    if (!l.price_per_sqft || !zones.includes(l.zone)) continue;
-    const k = l.month + "|" + l.zone;
-    (byKey.get(k) || byKey.set(k, []).get(k)).push(l.price_per_sqft);
-  }
-  const months = [...new Set([...byKey.keys()].map((k) => k.split("|")[0]))].sort();
-  const series = zones.map((z) => ({ z, pts: months.map((mo) => { const v = byKey.get(mo + "|" + z); return v ? { v: Math.round(median(v)), n: v.length } : null; }) }))
-    .filter((s) => s.pts.some(Boolean));
+  // Leave out localities with a single quarter so a newcomer doesn't shift the zone line.
+  const all = filteredLocPrices(), nq = new Map();
+  for (const r of all) nq.set(r.loc, (nq.get(r.loc) || 0) + 1);
+  const rows = all.filter((r) => nq.get(r.loc) > 1);
+  const quarters = [...new Set(rows.map((r) => r.q))].sort();
+  const zones = (state.zone === "all" ? ZONES : [state.zone]).filter((z) => rows.some((r) => r.zone === z));
+  const series = zones.map((z) => ({ z, pts: quarters.map((q) => {
+    const at = rows.filter((r) => r.zone === z && r.q === q);
+    if (!at.length) return null;
+    return { v: Math.round(median(at.map((r) => r.avg))), lo: median(at.map((r) => r.low).filter(Boolean)), hi: median(at.map((r) => r.high).filter(Boolean)), n: at.length };
+  }) })).filter((s) => s.pts.some(Boolean));
   legend("price-legend", series.map((s) => s.z), "line");
-  if (!months.length) {
-    box.replaceChildren(el("div", { class: "empty" }, "No listings yet. Add rows to ", el("code", { text: "data/listings/manual.csv" }), "."));
-    $("price-table").replaceChildren();
-    return;
-  }
+  const head = ["Quarter", ...series.map((s) => `${s.z} ₹/sq ft`), ...series.map((s) => `${s.z} localities`)];
+  $("price-table").replaceChildren(simpleTable(head, quarters.map((q, i) => [qLabel(q), ...series.map((s) => s.pts[i] ? fmtInt.format(s.pts[i].v) : "–"), ...series.map((s) => s.pts[i] ? s.pts[i].n : 0)]).reverse()));
+  if (!series.length) { box.replaceChildren(el("div", { class: "empty", text: "No asking-price data for these filters." })); return; }
+
   const W = chartWidth(box), narrow = W < 520;
-  const H = narrow ? 190 : 230, m = { t: 10, r: narrow ? 78 : 96, b: 24, l: 42 };
+  const H = narrow ? 200 : 240, m = { t: 10, r: narrow ? 80 : 96, b: 24, l: 42 };
   const iw = W - m.l - m.r, ih = H - m.t - m.b;
-  const all = series.flatMap((s) => s.pts.filter(Boolean).map((p) => p.v));
-  const min = Math.max(0, Math.floor((Math.min(...all) * 0.9) / 1000) * 1000);
-  const { max: span, step: pstep } = niceScale(Math.max(...all) * 1.05 - min), max = min + span;
-  const X = (i) => m.l + (months.length === 1 ? iw / 2 : (i / (months.length - 1)) * iw);
+  const band = series.length === 1;
+  const vals = series.flatMap((s) => s.pts.filter(Boolean).flatMap((p) => band ? [p.v, p.lo || p.v, p.hi || p.v] : [p.v]));
+  const min = Math.max(0, Math.floor((Math.min(...vals) * 0.92) / 500) * 500);
+  const { max: span, step: pstep } = niceScale(Math.max(...vals) * 1.03 - min), max = min + span;
+  const X = (i) => m.l + (quarters.length === 1 ? iw / 2 : (i / (quarters.length - 1)) * iw);
   const Y = (v) => m.t + ih - ((v - min) / (max - min)) * ih;
-  const mLabel = (mo, long) => new Date(mo + "-01T00:00:00").toLocaleDateString("en-IN", long ? { month: "long", year: "numeric" } : { month: "short", year: "2-digit" });
-  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "img", "aria-label": "Median asking price per sq ft by month and zone" });
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "img", "aria-label": "Median asking price per sq ft by quarter and zone" });
   for (let v = min; v <= max + 1e-9; v += pstep) {
     const y = Y(v);
     svg.append(sv("line", { class: v === min ? "axis" : "grid", x1: m.l, x2: W - m.r, y1: y, y2: y }));
     svg.append(sv("text", { class: "tick", x: m.l - 6, y: y + 4, "text-anchor": "end" }, "₹" + (v >= 1000 ? (v / 1000).toLocaleString("en-IN", { maximumFractionDigits: 1 }) + "k" : v)));
   }
-  const every = Math.max(1, Math.ceil(months.length / Math.max(1, Math.floor(iw / 56))));
-  months.forEach((mo, i) => { if (i % every === 0) svg.append(sv("text", { class: "tick", x: X(i), y: H - 6, "text-anchor": "middle" }, mLabel(mo))); });
+  const every = Math.max(1, Math.ceil(quarters.length / Math.max(1, Math.floor(iw / 56))));
+  quarters.forEach((q, i) => { if (i % every === 0 || i === quarters.length - 1) svg.append(sv("text", { class: "tick", x: X(i), y: H - 6, "text-anchor": "middle" }, qShort(q))); });
   const labels = [];
   for (const s of series) {
     const color = zoneColor(s.z);
+    if (band) {
+      const idx = s.pts.map((p, i) => (p && p.lo && p.hi ? i : -1)).filter((i) => i >= 0);
+      if (idx.length > 1) svg.append(sv("path", { class: "band", fill: color,
+        d: "M" + idx.map((i) => `${X(i)},${Y(s.pts[i].hi)}`).join("L") + "L" + [...idx].reverse().map((i) => `${X(i)},${Y(s.pts[i].lo)}`).join("L") + "Z" }));
+    }
     let d = "", pen = false;
     s.pts.forEach((p, i) => { if (!p) { pen = false; return; } d += (pen ? "L" : "M") + X(i) + "," + Y(p.v); pen = true; });
     svg.append(sv("path", { d, fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
     s.pts.forEach((p, i) => { if (p) svg.append(sv("circle", { cx: X(i), cy: Y(p.v), r: 4, fill: color, stroke: css("--surface-1"), "stroke-width": 2 })); });
     const lastI = s.pts.map(Boolean).lastIndexOf(true);
-    labels.push({ y: Y(s.pts[lastI].v), x: X(lastI), text: s.z });
+    labels.push({ y: Y(s.pts[lastI].v), x: X(lastI), text: band ? "₹" + fmtInt.format(s.pts[lastI].v) : s.z });
   }
   labels.sort((a, b) => a.y - b.y);
   for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i - 1].y < 14) labels[i].y = labels[i - 1].y + 14;
   for (const l of labels) svg.append(sv("text", { class: "dlabel", x: l.x + 8, y: l.y + 4 }, l.text));
   const cross = sv("line", { class: "cross", y1: m.t, y2: m.t + ih, visibility: "hidden" });
   svg.append(cross);
-  const hit = sv("rect", { class: "hit", x: m.l, y: m.t, width: iw, height: ih, tabindex: 0, "aria-label": "Price chart; use arrow keys for values" });
-  let fi = months.length - 1;
+  const hit = sv("rect", { class: "hit", x: m.l - 10, y: m.t, width: iw + 20, height: ih, tabindex: 0, "aria-label": "Price chart; use arrow keys for values" });
+  let fi = quarters.length - 1;
   const at = (i, e) => {
     cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
-    showTip(e, mLabel(months[i], true), series.map((s) => [zoneColor(s.z), `${s.z}${s.pts[i] ? ` (${s.pts[i].n})` : ""}`, s.pts[i] ? "₹" + fmtInt.format(s.pts[i].v) : "–"]));
+    const rowsT = series.map((s) => [zoneColor(s.z), `${s.z}${s.pts[i] ? ` (${s.pts[i].n})` : ""}`, s.pts[i] ? "₹" + fmtInt.format(s.pts[i].v) : "–"]);
+    if (band && series[0].pts[i] && series[0].pts[i].lo) rowsT.push(["transparent", "Typical range", `₹${fmtInt.format(Math.round(series[0].pts[i].lo))}–${fmtInt.format(Math.round(series[0].pts[i].hi))}`]);
+    showTip(e, qLabel(quarters[i]), rowsT);
   };
   const pick = (e) => {
     const r = svg.getBoundingClientRect(), px = ((e.clientX - r.left) / r.width) * W;
-    fi = months.length === 1 ? 0 : Math.max(0, Math.min(months.length - 1, Math.round(((px - m.l) / iw) * (months.length - 1))));
+    fi = quarters.length === 1 ? 0 : Math.max(0, Math.min(quarters.length - 1, Math.round(((px - m.l) / iw) * (quarters.length - 1))));
     at(fi, e);
   };
   hit.addEventListener("pointermove", pick); hit.addEventListener("pointerdown", pick);
   hit.addEventListener("focus", (e) => at(fi, e));
   hit.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowLeft") fi = Math.max(0, fi - 1); else if (e.key === "ArrowRight") fi = Math.min(months.length - 1, fi + 1); else return;
+    if (e.key === "ArrowLeft") fi = Math.max(0, fi - 1); else if (e.key === "ArrowRight") fi = Math.min(quarters.length - 1, fi + 1); else return;
     e.preventDefault(); at(fi, { currentTarget: hit, type: "focus" });
   });
   const off = () => { cross.setAttribute("visibility", "hidden"); hideTip(); };
   hit.addEventListener("pointerleave", off); hit.addEventListener("blur", off);
   svg.append(hit);
   box.replaceChildren(svg);
-  const head = ["Month", ...series.map((s) => `${s.z} ₹/sq ft`), ...series.map((s) => `${s.z} n`)];
-  $("price-table").replaceChildren(simpleTable(head, months.map((mo, i) => [mLabel(mo), ...series.map((s) => s.pts[i] ? fmtInt.format(s.pts[i].v) : "–"), ...series.map((s) => s.pts[i] ? s.pts[i].n : 0)]).reverse()));
+}
+
+/* ---------- asking price: locality list ---------- */
+function locSpark(values, color) {
+  const pts = values.map((v, i) => [i, v]).filter(([, v]) => v);
+  const W = 72, H = 28, vs = pts.map((p) => p[1]);
+  const lo = Math.min(...vs), hi = Math.max(...vs), n = values.length - 1 || 1;
+  const s = sv("svg", { viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true" });
+  if (pts.length < 2) return s;
+  const xy = pts.map(([i, v]) => [2 + (i / n) * (W - 4), H - 4 - (hi === lo ? 0.5 : (v - lo) / (hi - lo)) * (H - 8)]);
+  s.append(sv("path", { d: "M" + xy.map((p) => p.join(",")).join("L"), fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+  const last = xy[xy.length - 1];
+  s.append(sv("circle", { cx: last[0], cy: last[1], r: 2.5, fill: color }));
+  return s;
+}
+function renderLocalities() {
+  const rows = filteredLocPrices();
+  const quarters = [...new Set((DATA.locality_prices || []).filter((r) => r.type === state.ptype).map((r) => r.q))].sort();
+  const by = new Map();
+  for (const r of rows) (by.get(r.loc) || by.set(r.loc, { loc: r.loc, zone: r.zone, area: r.area, byQ: {} }).get(r.loc)).byQ[r.q] = r.avg;
+  const list = [...by.values()].map((l) => {
+    const qs = Object.keys(l.byQ).sort(), last = qs[qs.length - 1];
+    const yearAgo = quarters[quarters.indexOf(last) - 4];
+    const base = l.byQ[yearAgo] != null ? l.byQ[yearAgo] : l.byQ[qs[0]];
+    const baseQ = l.byQ[yearAgo] != null ? yearAgo : qs[0];
+    return { ...l, last, price: l.byQ[last], change: baseQ !== last ? pct(l.byQ[last], base) : null, oneYear: l.byQ[yearAgo] != null, values: quarters.map((q) => l.byQ[q] || null) };
+  });
+  const sorters = { price: (a, b) => b.price - a.price, change: (a, b) => (b.change ?? -1e9) - (a.change ?? -1e9), name: (a, b) => a.loc.localeCompare(b.loc) };
+  list.sort(sorters[state.locSort]);
+  $("loc-count").textContent = fmtInt.format(list.length);
+  if (!list.length) { $("loc-list").replaceChildren(el("div", { class: "empty", text: "No localities with asking prices for these filters." })); return; }
+  const latestQ = quarters[quarters.length - 1];
+  $("loc-list").replaceChildren(el("div", { class: "loc-list" }, ...list.map((l) => el("div", { class: "loc-row", style: `--zone:${zoneColor(l.zone)}` },
+    el("div", { style: "min-width:0" }, el("div", { class: "n", text: l.loc }), el("div", { class: "a", text: `${shortArea(l.area)}${l.last !== latestQ ? " · as of " + qLabel(l.last) : ""}` })),
+    locSpark(l.values, zoneColor(l.zone)),
+    el("div", { class: "v" }, el("b", { text: "₹" + fmtInt.format(l.price) }),
+      el("span", { text: l.change == null ? "new" : `${fmtPct(l.change)} ${l.oneYear ? "1y" : "since " + qShort(Object.keys(l.byQ).sort()[0])}` }))))));
 }
 
 /* ---------- tables ---------- */
@@ -513,7 +589,8 @@ function render(resetPaging = true) {
   renderTiles(projects);
   renderLaunchChart(projects);
   renderAreaChart(projects);
-  renderPriceChart(listings);
+  renderPriceTrend();
+  renderLocalities();
   renderProjects();
   renderListings(listings);
 }

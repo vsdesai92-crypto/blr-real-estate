@@ -1,6 +1,6 @@
 # blr-real-estate
 
-A market-watch tracker for residential real estate in North Bangalore. It collects RERA project data every week and shows it, together with listing prices, on a web dashboard, so the market can be followed over time.
+A market-watch tracker for residential real estate in North Bangalore. It collects RERA project data and locality asking prices every week and shows them on a web dashboard, so the market can be followed over time.
 
 **Dashboard:** https://vsdesai92-crypto.github.io/blr-real-estate/
 
@@ -27,7 +27,8 @@ The taluks covered are Bengaluru North, Yelahanka, Devanahalli, Nelamangala and 
 - **Summary tiles:** projects with their split by zone (or by stage within one zone), new RERA registrations in the last 12 months with a quarterly sparkline, homes launched, projects past their proposed completion date, and the latest median asking price.
 - **New RERA projects per quarter**, by zone.
 - **Busiest areas:** projects per area; tap a bar to filter to that area.
-- **Asking price:** median ₹ per sq ft per month, by zone.
+- **Asking price:** median asking price per sq ft per quarter, by zone, for apartments, plots or houses (one zone shows its typical price range as a band).
+- **Localities:** each locality's latest asking price, its 1-year change and a sparkline; sort by price, rise or name.
 - **Projects:** builder, village and area, type and stage, completion date, units or plots, project cost, land and complaints, with a link to each project's full RERA details.
 - **Listings.**
 
@@ -48,10 +49,10 @@ It then opens full-screen with its own icon, and shows the last loaded data when
 | Source | How | Status |
 |---|---|---|
 | Karnataka RERA | [karnataka-rera-projects](https://github.com/Vonter/karnataka-rera-projects) by Vonter, which republishes the [Karnataka RERA portal](https://rera.karnataka.gov.in/) | Collected weekly |
+| Asking price by locality | [Magicbricks Property Rates & Price Trends](https://www.magicbricks.com/Property-Rates-Trends/ALL-RESIDENTIAL-rates-in-Bangalore): quarterly average, low and high ₹/sq ft for 36 localities ([config/price_localities.json](config/price_localities.json)) | Collected weekly into [data/locality_prices.csv](data/locality_prices.csv) |
 | Listings, by hand | Rows in [data/listings/manual.csv](data/listings/manual.csv) | Ready to use |
-| Listings, from property sites | One collector per site, writing its own CSV to `data/listings/` | Not built yet: each site's terms must be checked first |
 
-RERA has no sale prices, so the price chart depends on listings.
+**About the asking-price data.** Magicbricks' Terms of Use prohibit automated extraction without their written consent; the repository owner chose to collect anyway. To keep the impact small, the collector visits only the rates pages (allowed by their robots.txt), once a week, 3 seconds apart (about 80 pages), and stores locality averages only, never individual listings. Magicbricks can block it at any time; the weekly run then keeps the last data and carries on. Each page shows five quarters, and the CSV keeps every quarter collected, so history grows over time. Plot prices are converted from ₹/sq yard to ₹/sq ft.
 
 ### Adding a listing by hand
 
@@ -82,6 +83,7 @@ Add a row to `data/listings/manual.csv` and push. Columns:
 
 ```bash
 python3 scripts/collect_rera.py
+python3 scripts/collect_locality_prices.py   # about 5 minutes
 python3 scripts/build_site.py
 python3 -m http.server 8765 --directory site
 ```
@@ -93,7 +95,8 @@ Then open http://localhost:8765.
 ```
 config/areas.json          taluks, hoblis, zones and place-name fallbacks
 scripts/collect_rera.py    downloads and filters RERA projects -> data/rera_projects.json
-scripts/build_site.py      merges RERA and listings -> site/data.json
+scripts/collect_locality_prices.py  Magicbricks locality asking prices -> data/locality_prices.csv
+scripts/build_site.py      merges RERA, asking prices and listings -> site/data.json
 scripts/make_icons.py      draws the app icons in site/icons/
 data/rera_projects.json    the filtered RERA projects (updated weekly)
 data/listings/*.csv        listings (manual.csv, plus one file per future collector)
