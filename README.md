@@ -24,13 +24,24 @@ The taluks covered are Bengaluru North, Yelahanka, Devanahalli, Nelamangala and 
 
 ## What the dashboard shows
 
-- **Summary tiles:** projects, new RERA registrations and homes launched in the last 12 months, projects past their proposed completion date, listings tracked.
-- **New RERA registrations per quarter**, by zone, for the last 5 years.
-- **Listing price per sq ft:** median asking price per month, by zone.
-- **RERA projects table:** builder, area and village, type and stage, registration and completion dates, units or plots, land, project cost, complaints, with a link to each project's full RERA details.
-- **Listings table.**
+- **Summary tiles:** projects with their split by zone (or by stage within one zone), new RERA registrations in the last 12 months with a quarterly sparkline, homes launched, projects past their proposed completion date, and the latest median asking price.
+- **New RERA projects per quarter**, by zone.
+- **Busiest areas:** projects per area; tap a bar to filter to that area.
+- **Asking price:** median ₹ per sq ft per month, by zone.
+- **Projects:** builder, village and area, type and stage, completion date, units or plots, project cost, land and complaints, with a link to each project's full RERA details.
+- **Listings.**
 
-Every view follows the zone, area, type and search filters.
+Every view follows the zone chips and the area, type and search filters. Each chart has a table view.
+
+### On a phone
+
+The dashboard is built for phones first: charts resize to the screen, tables become cards, and controls are thumb-sized. It has light and dark modes (the moon/sun button; it follows the phone's setting until you choose).
+
+To add it to the home screen, open the dashboard link, then:
+- **iPhone (Safari):** Share → Add to Home Screen.
+- **Android (Chrome):** menu → Add to Home screen (or Install app).
+
+It then opens full-screen with its own icon, and shows the last loaded data when offline.
 
 ## Data
 
@@ -83,6 +94,7 @@ Then open http://localhost:8765.
 config/areas.json          taluks, hoblis, zones and place-name fallbacks
 scripts/collect_rera.py    downloads and filters RERA projects -> data/rera_projects.json
 scripts/build_site.py      merges RERA and listings -> site/data.json
+scripts/make_icons.py      draws the app icons in site/icons/
 data/rera_projects.json    the filtered RERA projects (updated weekly)
 data/listings/*.csv        listings (manual.csv, plus one file per future collector)
 site/                      the dashboard
