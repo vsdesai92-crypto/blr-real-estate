@@ -1,359 +1,359 @@
 quarter,locality,zone,area,type,avg_per_sqft,low_per_sqft,high_per_sqft,fetched_on,source
-2025-Q3,Bagalur,North,Jala,Apartment,9596,7991,11201,2026-12-18,Magicbricks
-2025-Q3,Bagalur,North,Jala,Plot,4280,3216,5344,2026-12-18,Magicbricks
-2025-Q3,Bagalur Main Road,North,Jala,Apartment,9840,8226,11453,2026-12-18,Magicbricks
-2025-Q3,Bagalur Main Road,North,Jala,Plot,4883,3722,6045,2026-12-18,Magicbricks
-2025-Q3,Bellary Road,North,Jala,Apartment,9348,7066,11631,2026-12-18,Magicbricks
-2025-Q3,Bellary Road,North,Jala,House,12184,8576,15791,2026-12-18,Magicbricks
-2025-Q3,Bellary Road,North,Jala,Plot,7001,5068,8934,2026-12-18,Magicbricks
-2025-Q3,Byatarayanapura,North,Yelahanka,Apartment,13797,9697,17896,2026-12-18,Magicbricks
-2025-Q3,Chikkajala,North,Jala,Plot,4580,3436,5725,2026-12-18,Magicbricks
-2025-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9059,7337,10780,2026-12-18,Magicbricks
-2025-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6374,4757,7992,2026-12-18,Magicbricks
-2025-Q3,Doddaballapur Road,North,Yelahanka,Apartment,9146,6900,11392,2026-12-18,Magicbricks
-2025-Q3,Doddaballapur Road,North,Yelahanka,House,9867,6923,12810,2026-12-18,Magicbricks
-2025-Q3,Doddaballapur Road,North,Yelahanka,Plot,4784,3383,6185,2026-12-18,Magicbricks
-2025-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11928,10937,12919,2026-12-18,Magicbricks
-2025-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3968,2934,5001,2026-12-18,Magicbricks
-2025-Q3,Hebbal,North,Kasaba (Bengaluru North),Apartment,15449,11482,19416,2026-12-18,Magicbricks
-2025-Q3,Hebbal,North,Kasaba (Bengaluru North),House,8698,5781,11615,2026-12-18,Magicbricks
-2025-Q3,Hebbal,North,Kasaba (Bengaluru North),Plot,9800,6810,12790,2026-12-18,Magicbricks
-2025-Q3,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,8429,6356,10501,2026-12-18,Magicbricks
-2025-Q3,Hennur,North,Kasaba (Bengaluru North),Apartment,9533,6897,12168,2026-12-18,Magicbricks
-2025-Q3,Hennur,North,Kasaba (Bengaluru North),House,8053,5906,10200,2026-12-18,Magicbricks
-2025-Q3,Hennur,North,Kasaba (Bengaluru North),Plot,8759,5998,11519,2026-12-18,Magicbricks
-2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10034,7159,12909,2026-12-18,Magicbricks
-2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8158,5508,10807,2026-12-18,Magicbricks
-2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,5053,3826,6281,2026-12-18,Magicbricks
-2025-Q3,Jakkur,North,Yelahanka,Apartment,10390,7736,13043,2026-12-18,Magicbricks
-2025-Q3,Jakkur,North,Yelahanka,Plot,12080,9072,15088,2026-12-18,Magicbricks
-2025-Q3,Jakkuru Layout,North,Yelahanka,Apartment,10696,8290,13102,2026-12-18,Magicbricks
-2025-Q3,Jalahalli,North-West,Yeshwanthpur,Apartment,8391,6743,10039,2026-12-18,Magicbricks
-2025-Q3,Jalahalli,North-West,Yeshwanthpur,House,5983,4192,7774,2026-12-18,Magicbricks
-2025-Q3,Jalahalli,North-West,Yeshwanthpur,Plot,5508,4441,6575,2026-12-18,Magicbricks
-2025-Q3,Jalahalli West,North-West,Yeshwanthpur,Apartment,8067,6081,10053,2026-12-18,Magicbricks
-2025-Q3,Kodigehalli,North,Yelahanka,Apartment,6019,5194,6843,2026-12-18,Magicbricks
-2025-Q3,Kodigehalli,North,Yelahanka,Plot,12580,8357,16803,2026-12-18,Magicbricks
-2025-Q3,Kogilu,North,Yelahanka,Apartment,9976,7792,12159,2026-12-18,Magicbricks
-2025-Q3,Mallasandra,North-West,Yeshwanthpur,Apartment,10431,8503,12359,2026-12-18,Magicbricks
-2025-Q3,Mathikere,North-West,Yeshwanthpur,Apartment,9350,6910,11790,2026-12-18,Magicbricks
-2025-Q3,Mathikere,North-West,Yeshwanthpur,House,16301,12204,20398,2026-12-18,Magicbricks
-2025-Q3,Nagavara,North,Kasaba (Bengaluru North),Apartment,9560,6463,12656,2026-12-18,Magicbricks
-2025-Q3,Nagavara,North,Kasaba (Bengaluru North),Plot,12904,9414,16394,2026-12-18,Magicbricks
-2025-Q3,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3373,2522,4225,2026-12-18,Magicbricks
-2025-Q3,Peenya,North-West,Yeshwanthpur,Apartment,10118,7671,12565,2026-12-18,Magicbricks
-2025-Q3,Peenya,North-West,Yeshwanthpur,House,8930,6614,11246,2026-12-18,Magicbricks
-2025-Q3,Peenya,North-West,Yeshwanthpur,Plot,7498,5103,9893,2026-12-18,Magicbricks
-2025-Q3,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6211,5457,6966,2026-12-18,Magicbricks
-2025-Q3,RT Nagar,North,Kasaba (Bengaluru North),House,8525,6112,10938,2026-12-18,Magicbricks
-2025-Q3,Rachenahalli,North,Yelahanka,Apartment,11065,9020,13110,2026-12-18,Magicbricks
-2025-Q3,Rajanukunte,North,Yelahanka,Plot,3410,2658,4161,2026-12-18,Magicbricks
-2025-Q3,Sahakar Nagar,North,Yelahanka,Apartment,8843,6964,10722,2026-12-18,Magicbricks
-2025-Q3,Sahakar Nagar,North,Yelahanka,Plot,20155,14942,25367,2026-12-18,Magicbricks
-2025-Q3,Thanisandra,North,Yelahanka,Apartment,11144,8714,13575,2026-12-18,Magicbricks
-2025-Q3,Thanisandra,North,Yelahanka,House,6762,4958,8566,2026-12-18,Magicbricks
-2025-Q3,Thanisandra,North,Yelahanka,Plot,12430,9552,15308,2026-12-18,Magicbricks
-2025-Q3,Thanisandra Main Road,North,Yelahanka,Apartment,10819,8208,13429,2026-12-18,Magicbricks
-2025-Q3,Thanisandra Main Road,North,Yelahanka,House,8341,5806,10875,2026-12-18,Magicbricks
-2025-Q3,Thanisandra Main Road,North,Yelahanka,Plot,11942,9004,14880,2026-12-18,Magicbricks
-2025-Q3,Tumkur Road,North-West,Yeshwanthpur,Apartment,11853,8301,15406,2026-12-18,Magicbricks
-2025-Q3,Tumkur Road,North-West,Yeshwanthpur,House,11352,8062,14643,2026-12-18,Magicbricks
-2025-Q3,Tumkur Road,North-West,Yeshwanthpur,Plot,8405,5940,10869,2026-12-18,Magicbricks
-2025-Q3,Vidyaranyapura,North,Yelahanka,Apartment,6148,4855,7442,2026-12-18,Magicbricks
-2025-Q3,Vidyaranyapura,North,Yelahanka,House,6032,4421,7644,2026-12-18,Magicbricks
-2025-Q3,Vidyaranyapura,North,Yelahanka,Plot,8249,5691,10806,2026-12-18,Magicbricks
-2025-Q3,Yelahanka,North,Yelahanka,Apartment,8942,6795,11089,2026-12-18,Magicbricks
-2025-Q3,Yelahanka,North,Yelahanka,House,10657,7026,14287,2026-12-18,Magicbricks
-2025-Q3,Yelahanka,North,Yelahanka,Plot,6594,4842,8345,2026-12-18,Magicbricks
-2025-Q3,Yelahanka New Town,North,Yelahanka,Apartment,8677,6831,10523,2026-12-18,Magicbricks
-2025-Q3,Yelahanka New Town,North,Yelahanka,House,10075,7383,12767,2026-12-18,Magicbricks
-2025-Q3,Yelahanka New Town,North,Yelahanka,Plot,6238,4626,7850,2026-12-18,Magicbricks
-2025-Q4,Bagalur,North,Jala,Apartment,9827,8163,11492,2026-12-18,Magicbricks
-2025-Q4,Bagalur,North,Jala,Plot,3385,2234,4537,2026-12-18,Magicbricks
-2025-Q4,Bagalur Main Road,North,Jala,Apartment,9974,8355,11593,2026-12-18,Magicbricks
-2025-Q4,Bagalur Main Road,North,Jala,Plot,3561,2535,4588,2026-12-18,Magicbricks
-2025-Q4,Bellary Road,North,Jala,Apartment,9775,7381,12168,2026-12-18,Magicbricks
-2025-Q4,Bellary Road,North,Jala,House,12000,8503,15497,2026-12-18,Magicbricks
-2025-Q4,Bellary Road,North,Jala,Plot,7372,5363,9380,2026-12-18,Magicbricks
-2025-Q4,Byatarayanapura,North,Yelahanka,Apartment,13687,9786,17589,2026-12-18,Magicbricks
-2025-Q4,Chikkajala,North,Jala,Plot,4671,3653,5690,2026-12-18,Magicbricks
-2025-Q4,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9214,7457,10970,2026-12-18,Magicbricks
-2025-Q4,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6721,4977,8464,2026-12-18,Magicbricks
-2025-Q4,Doddaballapur Road,North,Yelahanka,Apartment,9870,7375,12364,2026-12-18,Magicbricks
-2025-Q4,Doddaballapur Road,North,Yelahanka,House,9615,6678,12551,2026-12-18,Magicbricks
-2025-Q4,Doddaballapur Road,North,Yelahanka,Plot,4816,3516,6117,2026-12-18,Magicbricks
-2025-Q4,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3626,2622,4629,2026-12-18,Magicbricks
-2025-Q4,Hebbal,North,Kasaba (Bengaluru North),Apartment,15978,11915,20041,2026-12-18,Magicbricks
-2025-Q4,Hebbal,North,Kasaba (Bengaluru North),House,7858,5525,10191,2026-12-18,Magicbricks
-2025-Q4,Hebbal,North,Kasaba (Bengaluru North),Plot,8572,5964,11179,2026-12-18,Magicbricks
-2025-Q4,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9578,6786,12371,2026-12-18,Magicbricks
-2025-Q4,Hennur,North,Kasaba (Bengaluru North),Apartment,10086,7670,12502,2026-12-18,Magicbricks
-2025-Q4,Hennur,North,Kasaba (Bengaluru North),House,7539,5603,9474,2026-12-18,Magicbricks
-2025-Q4,Hennur,North,Kasaba (Bengaluru North),Plot,7554,5375,9732,2026-12-18,Magicbricks
-2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10460,7526,13395,2026-12-18,Magicbricks
-2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8476,6093,10858,2026-12-18,Magicbricks
-2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4796,3495,6096,2026-12-18,Magicbricks
-2025-Q4,Jakkur,North,Yelahanka,Apartment,10841,8125,13558,2026-12-18,Magicbricks
-2025-Q4,Jakkur,North,Yelahanka,Plot,11996,9124,14867,2026-12-18,Magicbricks
-2025-Q4,Jakkuru Layout,North,Yelahanka,Apartment,11562,8518,14605,2026-12-18,Magicbricks
-2025-Q4,Jalahalli,North-West,Yeshwanthpur,Apartment,8545,6882,10208,2026-12-18,Magicbricks
-2025-Q4,Jalahalli,North-West,Yeshwanthpur,House,5625,3974,7277,2026-12-18,Magicbricks
-2025-Q4,Jalahalli West,North-West,Yeshwanthpur,Apartment,8118,6196,10040,2026-12-18,Magicbricks
-2025-Q4,Kodigehalli,North,Yelahanka,Apartment,5978,5205,6752,2026-12-18,Magicbricks
-2025-Q4,Kodigehalli,North,Yelahanka,Plot,14976,11301,18651,2026-12-18,Magicbricks
-2025-Q4,Kogilu,North,Yelahanka,Apartment,10353,8348,12358,2026-12-18,Magicbricks
-2025-Q4,Mallasandra,North-West,Yeshwanthpur,Apartment,10696,8855,12536,2026-12-18,Magicbricks
-2025-Q4,Mathikere,North-West,Yeshwanthpur,Apartment,9744,7325,12164,2026-12-18,Magicbricks
-2025-Q4,Mathikere,North-West,Yeshwanthpur,House,15994,11508,20481,2026-12-18,Magicbricks
-2025-Q4,Mathikere,North-West,Yeshwanthpur,Plot,8769,6344,11195,2026-12-18,Magicbricks
-2025-Q4,Nagavara,North,Kasaba (Bengaluru North),Apartment,11726,8529,14922,2026-12-18,Magicbricks
-2025-Q4,Nagavara,North,Kasaba (Bengaluru North),Plot,15183,10985,19382,2026-12-18,Magicbricks
-2025-Q4,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3690,2774,4607,2026-12-18,Magicbricks
-2025-Q4,Peenya,North-West,Yeshwanthpur,Apartment,10394,7899,12889,2026-12-18,Magicbricks
-2025-Q4,Peenya,North-West,Yeshwanthpur,House,8919,6489,11350,2026-12-18,Magicbricks
-2025-Q4,Peenya,North-West,Yeshwanthpur,Plot,9657,6815,12498,2026-12-18,Magicbricks
-2025-Q4,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6313,5454,7172,2026-12-18,Magicbricks
-2025-Q4,RT Nagar,North,Kasaba (Bengaluru North),House,8783,6112,11454,2026-12-18,Magicbricks
-2025-Q4,Rachenahalli,North,Yelahanka,Apartment,11233,9243,13224,2026-12-18,Magicbricks
-2025-Q4,Rajanukunte,North,Yelahanka,Plot,3186,2324,4049,2026-12-18,Magicbricks
-2025-Q4,Sahakar Nagar,North,Yelahanka,Apartment,8807,6945,10669,2026-12-18,Magicbricks
-2025-Q4,Sahakar Nagar,North,Yelahanka,Plot,23311,17058,29565,2026-12-18,Magicbricks
-2025-Q4,Sampigehalli,North,Yelahanka,Plot,11650,9180,14121,2026-12-18,Magicbricks
-2025-Q4,Thanisandra,North,Yelahanka,Apartment,11388,8800,13977,2026-12-18,Magicbricks
-2025-Q4,Thanisandra,North,Yelahanka,House,6614,4718,8510,2026-12-18,Magicbricks
-2025-Q4,Thanisandra,North,Yelahanka,Plot,12574,9769,15378,2026-12-18,Magicbricks
-2025-Q4,Thanisandra Main Road,North,Yelahanka,Apartment,11120,8399,13840,2026-12-18,Magicbricks
-2025-Q4,Thanisandra Main Road,North,Yelahanka,House,7734,5470,9997,2026-12-18,Magicbricks
-2025-Q4,Thanisandra Main Road,North,Yelahanka,Plot,12078,9199,14958,2026-12-18,Magicbricks
-2025-Q4,Tumkur Road,North-West,Yeshwanthpur,Apartment,12047,8655,15440,2026-12-18,Magicbricks
-2025-Q4,Tumkur Road,North-West,Yeshwanthpur,House,11511,8275,14747,2026-12-18,Magicbricks
-2025-Q4,Tumkur Road,North-West,Yeshwanthpur,Plot,8855,6333,11377,2026-12-18,Magicbricks
-2025-Q4,Vidyaranyapura,North,Yelahanka,Apartment,6724,5231,8217,2026-12-18,Magicbricks
-2025-Q4,Vidyaranyapura,North,Yelahanka,House,6419,4755,8082,2026-12-18,Magicbricks
-2025-Q4,Vidyaranyapura,North,Yelahanka,Plot,9937,6972,12903,2026-12-18,Magicbricks
-2025-Q4,Yelahanka,North,Yelahanka,Apartment,9793,7356,12230,2026-12-18,Magicbricks
-2025-Q4,Yelahanka,North,Yelahanka,House,9379,6386,12372,2026-12-18,Magicbricks
-2025-Q4,Yelahanka,North,Yelahanka,Plot,7517,5346,9689,2026-12-18,Magicbricks
-2025-Q4,Yelahanka New Town,North,Yelahanka,Apartment,8845,6806,10884,2026-12-18,Magicbricks
-2025-Q4,Yelahanka New Town,North,Yelahanka,House,11191,8448,13934,2026-12-18,Magicbricks
-2025-Q4,Yelahanka New Town,North,Yelahanka,Plot,9061,6228,11894,2026-12-18,Magicbricks
-2026-Q1,Bagalur,North,Jala,Apartment,10151,8409,11892,2026-12-18,Magicbricks
-2026-Q1,Bagalur,North,Jala,Plot,3476,2516,4435,2026-12-18,Magicbricks
-2026-Q1,Bagalur Main Road,North,Jala,Apartment,10372,8535,12209,2026-12-18,Magicbricks
-2026-Q1,Bagalur Main Road,North,Jala,Plot,6889,5365,8413,2026-12-18,Magicbricks
-2026-Q1,Bellary Road,North,Jala,Apartment,9911,7553,12270,2026-12-18,Magicbricks
-2026-Q1,Bellary Road,North,Jala,House,12537,8968,16107,2026-12-18,Magicbricks
-2026-Q1,Bellary Road,North,Jala,Plot,7534,5611,9457,2026-12-18,Magicbricks
-2026-Q1,Byatarayanapura,North,Yelahanka,Apartment,16155,11709,20601,2026-12-18,Magicbricks
-2026-Q1,Chikkajala,North,Jala,Plot,5212,3585,6839,2026-12-18,Magicbricks
-2026-Q1,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9568,7772,11365,2026-12-18,Magicbricks
-2026-Q1,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,7029,5400,8657,2026-12-18,Magicbricks
-2026-Q1,Doddaballapur Road,North,Yelahanka,Apartment,10042,7529,12555,2026-12-18,Magicbricks
-2026-Q1,Doddaballapur Road,North,Yelahanka,House,10754,7514,13995,2026-12-18,Magicbricks
-2026-Q1,Doddaballapur Road,North,Yelahanka,Plot,6119,4294,7943,2026-12-18,Magicbricks
-2026-Q1,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11564,9600,13527,2026-12-18,Magicbricks
-2026-Q1,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3317,2325,4309,2026-12-18,Magicbricks
-2026-Q1,Hebbal,North,Kasaba (Bengaluru North),Apartment,16337,12270,20404,2026-12-18,Magicbricks
-2026-Q1,Hebbal,North,Kasaba (Bengaluru North),House,8890,6158,11622,2026-12-18,Magicbricks
-2026-Q1,Hebbal,North,Kasaba (Bengaluru North),Plot,7416,5575,9257,2026-12-18,Magicbricks
-2026-Q1,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9389,6896,11883,2026-12-18,Magicbricks
-2026-Q1,Hennur,North,Kasaba (Bengaluru North),Apartment,9986,7460,12513,2026-12-18,Magicbricks
-2026-Q1,Hennur,North,Kasaba (Bengaluru North),Plot,8059,6086,10033,2026-12-18,Magicbricks
-2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10687,7660,13714,2026-12-18,Magicbricks
-2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8787,6459,11115,2026-12-18,Magicbricks
-2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4906,3730,6082,2026-12-18,Magicbricks
-2026-Q1,Jakkur,North,Yelahanka,Apartment,10907,8155,13659,2026-12-18,Magicbricks
-2026-Q1,Jakkur,North,Yelahanka,House,9460,7174,11745,2026-12-18,Magicbricks
-2026-Q1,Jakkur,North,Yelahanka,Plot,12176,9161,15192,2026-12-18,Magicbricks
-2026-Q1,Jakkuru Layout,North,Yelahanka,Apartment,13692,9324,18060,2026-12-18,Magicbricks
-2026-Q1,Jalahalli,North-West,Yeshwanthpur,Apartment,8565,6826,10304,2026-12-18,Magicbricks
-2026-Q1,Jalahalli,North-West,Yeshwanthpur,House,6348,4286,8410,2026-12-18,Magicbricks
-2026-Q1,Jalahalli,North-West,Yeshwanthpur,Plot,5379,4429,6329,2026-12-18,Magicbricks
-2026-Q1,Jalahalli West,North-West,Yeshwanthpur,Apartment,8387,6331,10443,2026-12-18,Magicbricks
-2026-Q1,Kodigehalli,North,Yelahanka,Apartment,6864,5489,8239,2026-12-18,Magicbricks
-2026-Q1,Kodigehalli,North,Yelahanka,Plot,13656,9055,18257,2026-12-18,Magicbricks
-2026-Q1,Kogilu,North,Yelahanka,Apartment,10523,8378,12668,2026-12-18,Magicbricks
-2026-Q1,Mallasandra,North-West,Yeshwanthpur,Apartment,11199,9478,12919,2026-12-18,Magicbricks
-2026-Q1,Mathikere,North-West,Yeshwanthpur,Apartment,10124,7957,12291,2026-12-18,Magicbricks
-2026-Q1,Mathikere,North-West,Yeshwanthpur,House,16502,12539,20465,2026-12-18,Magicbricks
-2026-Q1,Mathikere,North-West,Yeshwanthpur,Plot,10908,8015,13802,2026-12-18,Magicbricks
-2026-Q1,Nagavara,North,Kasaba (Bengaluru North),Apartment,12167,8875,15458,2026-12-18,Magicbricks
-2026-Q1,Nagavara,North,Kasaba (Bengaluru North),Plot,12163,7994,16332,2026-12-18,Magicbricks
-2026-Q1,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3449,2575,4324,2026-12-18,Magicbricks
-2026-Q1,Peenya,North-West,Yeshwanthpur,Apartment,10292,7789,12794,2026-12-18,Magicbricks
-2026-Q1,Peenya,North-West,Yeshwanthpur,House,9501,6868,12134,2026-12-18,Magicbricks
-2026-Q1,Peenya,North-West,Yeshwanthpur,Plot,7985,5308,10662,2026-12-18,Magicbricks
-2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6554,5214,7894,2026-12-18,Magicbricks
-2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),House,8721,6112,11329,2026-12-18,Magicbricks
-2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),Plot,14181,11024,17338,2026-12-18,Magicbricks
-2026-Q1,Rachenahalli,North,Yelahanka,Apartment,11707,9553,13861,2026-12-18,Magicbricks
-2026-Q1,Rajanukunte,North,Yelahanka,Plot,3879,2904,4854,2026-12-18,Magicbricks
-2026-Q1,Sahakar Nagar,North,Yelahanka,Apartment,9334,7032,11637,2026-12-18,Magicbricks
-2026-Q1,Sahakar Nagar,North,Yelahanka,Plot,21047,16175,25920,2026-12-18,Magicbricks
-2026-Q1,Sampigehalli,North,Yelahanka,Plot,12162,9407,14917,2026-12-18,Magicbricks
-2026-Q1,Thanisandra,North,Yelahanka,Apartment,11638,8989,14288,2026-12-18,Magicbricks
-2026-Q1,Thanisandra,North,Yelahanka,House,7005,4885,9124,2026-12-18,Magicbricks
-2026-Q1,Thanisandra,North,Yelahanka,Plot,12569,9835,15303,2026-12-18,Magicbricks
-2026-Q1,Thanisandra Main Road,North,Yelahanka,Apartment,11376,8547,14205,2026-12-18,Magicbricks
-2026-Q1,Thanisandra Main Road,North,Yelahanka,House,8276,5833,10718,2026-12-18,Magicbricks
-2026-Q1,Thanisandra Main Road,North,Yelahanka,Plot,12166,9171,15160,2026-12-18,Magicbricks
-2026-Q1,Tumkur Road,North-West,Yeshwanthpur,Apartment,12073,8641,15506,2026-12-18,Magicbricks
-2026-Q1,Tumkur Road,North-West,Yeshwanthpur,House,12190,8671,15709,2026-12-18,Magicbricks
-2026-Q1,Tumkur Road,North-West,Yeshwanthpur,Plot,8615,5988,11242,2026-12-18,Magicbricks
-2026-Q1,Vidyaranyapura,North,Yelahanka,Apartment,6796,5308,8284,2026-12-18,Magicbricks
-2026-Q1,Vidyaranyapura,North,Yelahanka,House,7016,5134,8898,2026-12-18,Magicbricks
-2026-Q1,Vidyaranyapura,North,Yelahanka,Plot,8070,5928,10212,2026-12-18,Magicbricks
-2026-Q1,Yelahanka,North,Yelahanka,Apartment,9997,7489,12505,2026-12-18,Magicbricks
-2026-Q1,Yelahanka,North,Yelahanka,House,11103,7590,14615,2026-12-18,Magicbricks
-2026-Q1,Yelahanka,North,Yelahanka,Plot,8046,6250,9841,2026-12-18,Magicbricks
-2026-Q1,Yelahanka New Town,North,Yelahanka,Apartment,9447,7131,11763,2026-12-18,Magicbricks
-2026-Q1,Yelahanka New Town,North,Yelahanka,House,11276,8350,14202,2026-12-18,Magicbricks
-2026-Q1,Yelahanka New Town,North,Yelahanka,Plot,10978,8000,13955,2026-12-18,Magicbricks
-2026-Q2,Bagalur,North,Jala,Apartment,10464,8657,12270,2026-12-18,Magicbricks
-2026-Q2,Bagalur,North,Jala,Plot,3387,2751,4023,2026-12-18,Magicbricks
-2026-Q2,Bagalur Main Road,North,Jala,Apartment,10734,8627,12841,2026-12-18,Magicbricks
-2026-Q2,Bagalur Main Road,North,Jala,Plot,4962,3455,6469,2026-12-18,Magicbricks
-2026-Q2,Bellary Road,North,Jala,Apartment,9911,7550,12273,2026-12-18,Magicbricks
-2026-Q2,Bellary Road,North,Jala,House,12898,9453,16342,2026-12-18,Magicbricks
-2026-Q2,Bellary Road,North,Jala,Plot,7722,5698,9745,2026-12-18,Magicbricks
-2026-Q2,Byatarayanapura,North,Yelahanka,Apartment,16603,12097,21110,2026-12-18,Magicbricks
-2026-Q2,Chikkajala,North,Jala,Plot,6779,5328,8231,2026-12-18,Magicbricks
-2026-Q2,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9425,7709,11140,2026-12-18,Magicbricks
-2026-Q2,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,7136,5409,8862,2026-12-18,Magicbricks
-2026-Q2,Doddaballapur Road,North,Yelahanka,Apartment,9984,7510,12458,2026-12-18,Magicbricks
-2026-Q2,Doddaballapur Road,North,Yelahanka,House,11151,8088,14214,2026-12-18,Magicbricks
-2026-Q2,Doddaballapur Road,North,Yelahanka,Plot,5351,3742,6960,2026-12-18,Magicbricks
-2026-Q2,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11206,8868,13544,2026-12-18,Magicbricks
-2026-Q2,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,4249,3317,5180,2026-12-18,Magicbricks
-2026-Q2,Hebbal,North,Kasaba (Bengaluru North),Apartment,16398,12285,20512,2026-12-18,Magicbricks
-2026-Q2,Hebbal,North,Kasaba (Bengaluru North),House,8793,6209,11378,2026-12-18,Magicbricks
-2026-Q2,Hebbal,North,Kasaba (Bengaluru North),Plot,8101,5718,10485,2026-12-18,Magicbricks
-2026-Q2,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9015,6493,11536,2026-12-18,Magicbricks
-2026-Q2,Hennur,North,Kasaba (Bengaluru North),Apartment,10003,7518,12488,2026-12-18,Magicbricks
-2026-Q2,Hennur,North,Kasaba (Bengaluru North),Plot,8155,6071,10239,2026-12-18,Magicbricks
-2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10366,7417,13316,2026-12-18,Magicbricks
-2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,House,9517,6941,12093,2026-12-18,Magicbricks
-2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4815,3675,5954,2026-12-18,Magicbricks
-2026-Q2,Jakkur,North,Yelahanka,Apartment,10943,8256,13631,2026-12-18,Magicbricks
-2026-Q2,Jakkur,North,Yelahanka,House,8422,5852,10992,2026-12-18,Magicbricks
-2026-Q2,Jakkur,North,Yelahanka,Plot,12204,9062,15346,2026-12-18,Magicbricks
-2026-Q2,Jakkuru Layout,North,Yelahanka,Apartment,14818,10548,19089,2026-12-18,Magicbricks
-2026-Q2,Jalahalli,North-West,Yeshwanthpur,Apartment,8728,7105,10351,2026-12-18,Magicbricks
-2026-Q2,Jalahalli,North-West,Yeshwanthpur,House,6157,4217,8096,2026-12-18,Magicbricks
-2026-Q2,Jalahalli,North-West,Yeshwanthpur,Plot,8360,6074,10645,2026-12-18,Magicbricks
-2026-Q2,Jalahalli West,North-West,Yeshwanthpur,Apartment,8651,6813,10488,2026-12-18,Magicbricks
-2026-Q2,Kodigehalli,North,Yelahanka,Apartment,6596,5294,7898,2026-12-18,Magicbricks
-2026-Q2,Kodigehalli,North,Yelahanka,Plot,15068,10648,19488,2026-12-18,Magicbricks
-2026-Q2,Kogilu,North,Yelahanka,Apartment,10738,8655,12820,2026-12-18,Magicbricks
-2026-Q2,Mallasandra,North-West,Yeshwanthpur,Apartment,10791,8855,12727,2026-12-18,Magicbricks
-2026-Q2,Mathikere,North-West,Yeshwanthpur,Apartment,9924,7919,11928,2026-12-18,Magicbricks
-2026-Q2,Mathikere,North-West,Yeshwanthpur,House,16515,12634,20397,2026-12-18,Magicbricks
-2026-Q2,Mathikere,North-West,Yeshwanthpur,Plot,9175,6722,11629,2026-12-18,Magicbricks
-2026-Q2,Nagavara,North,Kasaba (Bengaluru North),Apartment,12343,9022,15664,2026-12-18,Magicbricks
-2026-Q2,Nagavara,North,Kasaba (Bengaluru North),Plot,12886,8315,17458,2026-12-18,Magicbricks
-2026-Q2,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3826,2963,4689,2026-12-18,Magicbricks
-2026-Q2,Peenya,North-West,Yeshwanthpur,Apartment,10242,7773,12710,2026-12-18,Magicbricks
-2026-Q2,Peenya,North-West,Yeshwanthpur,House,10193,7385,13000,2026-12-18,Magicbricks
-2026-Q2,Peenya,North-West,Yeshwanthpur,Plot,9894,6934,12854,2026-12-18,Magicbricks
-2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6813,5197,8429,2026-12-18,Magicbricks
-2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),House,9850,7197,12503,2026-12-18,Magicbricks
-2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),Plot,14454,11106,17801,2026-12-18,Magicbricks
-2026-Q2,Rachenahalli,North,Yelahanka,Apartment,12205,9946,14465,2026-12-18,Magicbricks
-2026-Q2,Rajanukunte,North,Yelahanka,Plot,4164,3124,5204,2026-12-18,Magicbricks
-2026-Q2,Sahakar Nagar,North,Yelahanka,Apartment,9522,7160,11884,2026-12-18,Magicbricks
-2026-Q2,Sahakar Nagar,North,Yelahanka,House,22176,15275,29076,2026-12-18,Magicbricks
-2026-Q2,Sahakar Nagar,North,Yelahanka,Plot,23600,17904,29296,2026-12-18,Magicbricks
-2026-Q2,Thanisandra,North,Yelahanka,Apartment,11832,9133,14531,2026-12-18,Magicbricks
-2026-Q2,Thanisandra,North,Yelahanka,House,7813,5493,10133,2026-12-18,Magicbricks
-2026-Q2,Thanisandra,North,Yelahanka,Plot,13232,10054,16409,2026-12-18,Magicbricks
-2026-Q2,Thanisandra Main Road,North,Yelahanka,Apartment,11658,8826,14490,2026-12-18,Magicbricks
-2026-Q2,Thanisandra Main Road,North,Yelahanka,House,9100,6259,11942,2026-12-18,Magicbricks
-2026-Q2,Thanisandra Main Road,North,Yelahanka,Plot,12631,9469,15793,2026-12-18,Magicbricks
-2026-Q2,Tumkur Road,North-West,Yeshwanthpur,Apartment,11986,8524,15447,2026-12-18,Magicbricks
-2026-Q2,Tumkur Road,North-West,Yeshwanthpur,House,12941,9186,16695,2026-12-18,Magicbricks
-2026-Q2,Tumkur Road,North-West,Yeshwanthpur,Plot,9320,6648,11993,2026-12-18,Magicbricks
-2026-Q2,Vidyaranyapura,North,Yelahanka,Apartment,6998,5449,8547,2026-12-18,Magicbricks
-2026-Q2,Vidyaranyapura,North,Yelahanka,House,7538,5379,9698,2026-12-18,Magicbricks
-2026-Q2,Vidyaranyapura,North,Yelahanka,Plot,7735,5795,9676,2026-12-18,Magicbricks
-2026-Q2,Yelahanka,North,Yelahanka,Apartment,9885,7437,12333,2026-12-18,Magicbricks
-2026-Q2,Yelahanka,North,Yelahanka,House,11054,7759,14348,2026-12-18,Magicbricks
-2026-Q2,Yelahanka,North,Yelahanka,Plot,8479,6050,10909,2026-12-18,Magicbricks
-2026-Q2,Yelahanka New Town,North,Yelahanka,Apartment,9840,7515,12165,2026-12-18,Magicbricks
-2026-Q2,Yelahanka New Town,North,Yelahanka,House,12422,9618,15226,2026-12-18,Magicbricks
-2026-Q2,Yelahanka New Town,North,Yelahanka,Plot,12111,8736,15486,2026-12-18,Magicbricks
-2026-Q3,Bagalur,North,Jala,Apartment,10591,8749,12433,2026-12-18,Magicbricks
-2026-Q3,Bagalur,North,Jala,Plot,3747,2608,4886,2026-12-18,Magicbricks
-2026-Q3,Bagalur Main Road,North,Jala,Apartment,11392,9506,13278,2026-12-18,Magicbricks
-2026-Q3,Bagalur Main Road,North,Jala,Plot,6524,4933,8115,2026-12-18,Magicbricks
-2026-Q3,Bellary Road,North,Jala,Apartment,10098,7720,12475,2026-12-18,Magicbricks
-2026-Q3,Bellary Road,North,Jala,House,12066,8578,15554,2026-12-18,Magicbricks
-2026-Q3,Bellary Road,North,Jala,Plot,7501,5563,9438,2026-12-18,Magicbricks
-2026-Q3,Byatarayanapura,North,Yelahanka,Apartment,16163,11430,20895,2026-12-18,Magicbricks
-2026-Q3,Chikkajala,North,Jala,Plot,6344,4412,8275,2026-12-18,Magicbricks
-2026-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9844,8008,11680,2026-12-18,Magicbricks
-2026-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6220,4591,7848,2026-12-18,Magicbricks
-2026-Q3,Doddaballapur Road,North,Yelahanka,Apartment,10114,7559,12669,2026-12-18,Magicbricks
-2026-Q3,Doddaballapur Road,North,Yelahanka,House,11434,8143,14726,2026-12-18,Magicbricks
-2026-Q3,Doddaballapur Road,North,Yelahanka,Plot,5288,3745,6831,2026-12-18,Magicbricks
-2026-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11181,9231,13130,2026-12-18,Magicbricks
-2026-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3729,2838,4619,2026-12-18,Magicbricks
-2026-Q3,Hebbal,North,Kasaba (Bengaluru North),Apartment,16103,11864,20343,2026-12-18,Magicbricks
-2026-Q3,Hebbal,North,Kasaba (Bengaluru North),House,6910,5064,8756,2026-12-18,Magicbricks
-2026-Q3,Hebbal,North,Kasaba (Bengaluru North),Plot,2986,2354,3618,2026-12-18,Magicbricks
-2026-Q3,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,8602,6870,10335,2026-12-18,Magicbricks
-2026-Q3,Hennur,North,Kasaba (Bengaluru North),Apartment,10016,7537,12494,2026-12-18,Magicbricks
-2026-Q3,Hennur,North,Kasaba (Bengaluru North),House,7807,5931,9683,2026-12-18,Magicbricks
-2026-Q3,Hennur,North,Kasaba (Bengaluru North),Plot,8145,6007,10284,2026-12-18,Magicbricks
-2026-Q3,Hesaraghatta,North-West,Hesaraghatta,Plot,1902,1439,2365,2026-12-18,Magicbricks
-2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10509,7522,13497,2026-12-18,Magicbricks
-2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,House,9084,6430,11737,2026-12-18,Magicbricks
-2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4459,3311,5608,2026-12-18,Magicbricks
-2026-Q3,Jakkur,North,Yelahanka,Apartment,10968,8310,13627,2026-12-18,Magicbricks
-2026-Q3,Jakkur,North,Yelahanka,House,8752,6050,11454,2026-12-18,Magicbricks
-2026-Q3,Jakkur,North,Yelahanka,Plot,11256,8073,14440,2026-12-18,Magicbricks
-2026-Q3,Jakkuru Layout,North,Yelahanka,Apartment,14537,10668,18405,2026-12-18,Magicbricks
-2026-Q3,Jalahalli,North-West,Yeshwanthpur,Apartment,8766,7074,10458,2026-12-18,Magicbricks
-2026-Q3,Jalahalli,North-West,Yeshwanthpur,House,6171,4358,7983,2026-12-18,Magicbricks
-2026-Q3,Jalahalli,North-West,Yeshwanthpur,Plot,5783,4586,6979,2026-12-18,Magicbricks
-2026-Q3,Jalahalli West,North-West,Yeshwanthpur,Apartment,8653,6864,10442,2026-12-18,Magicbricks
-2026-Q3,Kodigehalli,North,Yelahanka,Apartment,6811,5278,8344,2026-12-18,Magicbricks
-2026-Q3,Kodigehalli,North,Yelahanka,Plot,18342,14363,22321,2026-12-18,Magicbricks
-2026-Q3,Kogilu,North,Yelahanka,Apartment,10798,8649,12948,2026-12-18,Magicbricks
-2026-Q3,Mallasandra,North-West,Yeshwanthpur,Apartment,10865,8860,12871,2026-12-18,Magicbricks
-2026-Q3,Mathikere,North-West,Yeshwanthpur,Apartment,9794,7659,11928,2026-12-18,Magicbricks
-2026-Q3,Mathikere,North-West,Yeshwanthpur,House,14065,10405,17724,2026-12-18,Magicbricks
-2026-Q3,Mathikere,North-West,Yeshwanthpur,Plot,7751,5916,9586,2026-12-18,Magicbricks
-2026-Q3,Nagavara,North,Kasaba (Bengaluru North),Apartment,11785,8597,14972,2026-12-18,Magicbricks
-2026-Q3,Nagavara,North,Kasaba (Bengaluru North),Plot,10979,8205,13753,2026-12-18,Magicbricks
-2026-Q3,Nelamangala,North-West,Kasaba (Nelamangala),Plot,4089,3106,5072,2026-12-18,Magicbricks
-2026-Q3,Peenya,North-West,Yeshwanthpur,Apartment,10339,7843,12835,2026-12-18,Magicbricks
-2026-Q3,Peenya,North-West,Yeshwanthpur,House,9121,6432,11810,2026-12-18,Magicbricks
-2026-Q3,Peenya,North-West,Yeshwanthpur,Plot,8573,6172,10974,2026-12-18,Magicbricks
-2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6334,5365,7303,2026-12-18,Magicbricks
-2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),House,7091,4985,9196,2026-12-18,Magicbricks
-2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),Plot,3379,2622,4136,2026-12-18,Magicbricks
-2026-Q3,Rachenahalli,North,Yelahanka,Apartment,12250,9856,14644,2026-12-18,Magicbricks
-2026-Q3,Rajanukunte,North,Yelahanka,Plot,4131,3041,5221,2026-12-18,Magicbricks
-2026-Q3,Sadahalli,Devanahalli,Kasaba (Devanahalli),Plot,7749,6254,9245,2026-12-18,Magicbricks
-2026-Q3,Sahakar Nagar,North,Yelahanka,Apartment,9068,7021,11114,2026-12-18,Magicbricks
-2026-Q3,Sahakar Nagar,North,Yelahanka,House,17070,11619,22522,2026-12-18,Magicbricks
-2026-Q3,Sahakar Nagar,North,Yelahanka,Plot,24585,19458,29711,2026-12-18,Magicbricks
-2026-Q3,Sampigehalli,North,Yelahanka,Plot,12998,10548,15449,2026-12-18,Magicbricks
-2026-Q3,Thanisandra,North,Yelahanka,Apartment,11903,9202,14605,2026-12-18,Magicbricks
-2026-Q3,Thanisandra,North,Yelahanka,House,9301,6700,11901,2026-12-18,Magicbricks
-2026-Q3,Thanisandra,North,Yelahanka,Plot,14009,10639,17379,2026-12-18,Magicbricks
-2026-Q3,Thanisandra Main Road,North,Yelahanka,Apartment,11689,8839,14539,2026-12-18,Magicbricks
-2026-Q3,Thanisandra Main Road,North,Yelahanka,House,9111,6446,11776,2026-12-18,Magicbricks
-2026-Q3,Thanisandra Main Road,North,Yelahanka,Plot,12296,9249,15342,2026-12-18,Magicbricks
-2026-Q3,Tumkur Road,North-West,Yeshwanthpur,Apartment,11967,8500,15434,2026-12-18,Magicbricks
-2026-Q3,Tumkur Road,North-West,Yeshwanthpur,House,11018,7944,14092,2026-12-18,Magicbricks
-2026-Q3,Tumkur Road,North-West,Yeshwanthpur,Plot,7619,5185,10054,2026-12-18,Magicbricks
-2026-Q3,Vidyaranyapura,North,Yelahanka,Apartment,7240,5669,8810,2026-12-18,Magicbricks
-2026-Q3,Vidyaranyapura,North,Yelahanka,House,7480,5266,9693,2026-12-18,Magicbricks
-2026-Q3,Vidyaranyapura,North,Yelahanka,Plot,8348,5875,10822,2026-12-18,Magicbricks
-2026-Q3,Yelahanka,North,Yelahanka,Apartment,10164,7583,12745,2026-12-18,Magicbricks
-2026-Q3,Yelahanka,North,Yelahanka,House,10591,7356,13825,2026-12-18,Magicbricks
-2026-Q3,Yelahanka,North,Yelahanka,Plot,8146,5875,10416,2026-12-18,Magicbricks
-2026-Q3,Yelahanka New Town,North,Yelahanka,Apartment,9468,7302,11634,2026-12-18,Magicbricks
-2026-Q3,Yelahanka New Town,North,Yelahanka,House,13999,9948,18051,2026-12-18,Magicbricks
-2026-Q3,Yelahanka New Town,North,Yelahanka,Plot,12264,9209,15318,2026-12-18,Magicbricks
+2025-Q3,Bagalur,North,Jala,Apartment,9596,7991,11201,2026-12-21,Magicbricks
+2025-Q3,Bagalur,North,Jala,Plot,4280,3216,5344,2026-12-21,Magicbricks
+2025-Q3,Bagalur Main Road,North,Jala,Apartment,9840,8226,11453,2026-12-21,Magicbricks
+2025-Q3,Bagalur Main Road,North,Jala,Plot,4883,3722,6045,2026-12-21,Magicbricks
+2025-Q3,Bellary Road,North,Jala,Apartment,9348,7066,11631,2026-12-21,Magicbricks
+2025-Q3,Bellary Road,North,Jala,House,12184,8576,15791,2026-12-21,Magicbricks
+2025-Q3,Bellary Road,North,Jala,Plot,7001,5068,8934,2026-12-21,Magicbricks
+2025-Q3,Byatarayanapura,North,Yelahanka,Apartment,13797,9697,17896,2026-12-21,Magicbricks
+2025-Q3,Chikkajala,North,Jala,Plot,4580,3436,5725,2026-12-21,Magicbricks
+2025-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9059,7337,10780,2026-12-21,Magicbricks
+2025-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6374,4757,7992,2026-12-21,Magicbricks
+2025-Q3,Doddaballapur Road,North,Yelahanka,Apartment,9146,6900,11392,2026-12-21,Magicbricks
+2025-Q3,Doddaballapur Road,North,Yelahanka,House,9867,6923,12810,2026-12-21,Magicbricks
+2025-Q3,Doddaballapur Road,North,Yelahanka,Plot,4784,3383,6185,2026-12-21,Magicbricks
+2025-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11928,10937,12919,2026-12-21,Magicbricks
+2025-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3968,2934,5001,2026-12-21,Magicbricks
+2025-Q3,Hebbal,North,Kasaba (Bengaluru North),Apartment,15449,11482,19416,2026-12-21,Magicbricks
+2025-Q3,Hebbal,North,Kasaba (Bengaluru North),House,8698,5781,11615,2026-12-21,Magicbricks
+2025-Q3,Hebbal,North,Kasaba (Bengaluru North),Plot,9800,6810,12790,2026-12-21,Magicbricks
+2025-Q3,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,8429,6356,10501,2026-12-21,Magicbricks
+2025-Q3,Hennur,North,Kasaba (Bengaluru North),Apartment,9533,6897,12168,2026-12-21,Magicbricks
+2025-Q3,Hennur,North,Kasaba (Bengaluru North),House,8053,5906,10200,2026-12-21,Magicbricks
+2025-Q3,Hennur,North,Kasaba (Bengaluru North),Plot,8759,5998,11519,2026-12-21,Magicbricks
+2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10034,7159,12909,2026-12-21,Magicbricks
+2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8158,5508,10807,2026-12-21,Magicbricks
+2025-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,5053,3826,6281,2026-12-21,Magicbricks
+2025-Q3,Jakkur,North,Yelahanka,Apartment,10390,7736,13043,2026-12-21,Magicbricks
+2025-Q3,Jakkur,North,Yelahanka,Plot,12080,9072,15088,2026-12-21,Magicbricks
+2025-Q3,Jakkuru Layout,North,Yelahanka,Apartment,10696,8290,13102,2026-12-21,Magicbricks
+2025-Q3,Jalahalli,North-West,Yeshwanthpur,Apartment,8391,6743,10039,2026-12-21,Magicbricks
+2025-Q3,Jalahalli,North-West,Yeshwanthpur,House,5983,4192,7774,2026-12-21,Magicbricks
+2025-Q3,Jalahalli,North-West,Yeshwanthpur,Plot,5508,4441,6575,2026-12-21,Magicbricks
+2025-Q3,Jalahalli West,North-West,Yeshwanthpur,Apartment,8067,6081,10053,2026-12-21,Magicbricks
+2025-Q3,Kodigehalli,North,Yelahanka,Apartment,6019,5194,6843,2026-12-21,Magicbricks
+2025-Q3,Kodigehalli,North,Yelahanka,Plot,12580,8357,16803,2026-12-21,Magicbricks
+2025-Q3,Kogilu,North,Yelahanka,Apartment,9976,7792,12159,2026-12-21,Magicbricks
+2025-Q3,Mallasandra,North-West,Yeshwanthpur,Apartment,10431,8503,12359,2026-12-21,Magicbricks
+2025-Q3,Mathikere,North-West,Yeshwanthpur,Apartment,9350,6910,11790,2026-12-21,Magicbricks
+2025-Q3,Mathikere,North-West,Yeshwanthpur,House,16301,12204,20398,2026-12-21,Magicbricks
+2025-Q3,Nagavara,North,Kasaba (Bengaluru North),Apartment,9560,6463,12656,2026-12-21,Magicbricks
+2025-Q3,Nagavara,North,Kasaba (Bengaluru North),Plot,12904,9414,16394,2026-12-21,Magicbricks
+2025-Q3,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3373,2522,4225,2026-12-21,Magicbricks
+2025-Q3,Peenya,North-West,Yeshwanthpur,Apartment,10118,7671,12565,2026-12-21,Magicbricks
+2025-Q3,Peenya,North-West,Yeshwanthpur,House,8930,6614,11246,2026-12-21,Magicbricks
+2025-Q3,Peenya,North-West,Yeshwanthpur,Plot,7498,5103,9893,2026-12-21,Magicbricks
+2025-Q3,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6211,5457,6966,2026-12-21,Magicbricks
+2025-Q3,RT Nagar,North,Kasaba (Bengaluru North),House,8525,6112,10938,2026-12-21,Magicbricks
+2025-Q3,Rachenahalli,North,Yelahanka,Apartment,11065,9020,13110,2026-12-21,Magicbricks
+2025-Q3,Rajanukunte,North,Yelahanka,Plot,3410,2658,4161,2026-12-21,Magicbricks
+2025-Q3,Sahakar Nagar,North,Yelahanka,Apartment,8843,6964,10722,2026-12-21,Magicbricks
+2025-Q3,Sahakar Nagar,North,Yelahanka,Plot,20155,14942,25367,2026-12-21,Magicbricks
+2025-Q3,Thanisandra,North,Yelahanka,Apartment,11144,8714,13575,2026-12-21,Magicbricks
+2025-Q3,Thanisandra,North,Yelahanka,House,6762,4958,8566,2026-12-21,Magicbricks
+2025-Q3,Thanisandra,North,Yelahanka,Plot,12430,9552,15308,2026-12-21,Magicbricks
+2025-Q3,Thanisandra Main Road,North,Yelahanka,Apartment,10819,8208,13429,2026-12-21,Magicbricks
+2025-Q3,Thanisandra Main Road,North,Yelahanka,House,8341,5806,10875,2026-12-21,Magicbricks
+2025-Q3,Thanisandra Main Road,North,Yelahanka,Plot,11942,9004,14880,2026-12-21,Magicbricks
+2025-Q3,Tumkur Road,North-West,Yeshwanthpur,Apartment,11853,8301,15406,2026-12-21,Magicbricks
+2025-Q3,Tumkur Road,North-West,Yeshwanthpur,House,11352,8062,14643,2026-12-21,Magicbricks
+2025-Q3,Tumkur Road,North-West,Yeshwanthpur,Plot,8405,5940,10869,2026-12-21,Magicbricks
+2025-Q3,Vidyaranyapura,North,Yelahanka,Apartment,6148,4855,7442,2026-12-21,Magicbricks
+2025-Q3,Vidyaranyapura,North,Yelahanka,House,6032,4421,7644,2026-12-21,Magicbricks
+2025-Q3,Vidyaranyapura,North,Yelahanka,Plot,8249,5691,10806,2026-12-21,Magicbricks
+2025-Q3,Yelahanka,North,Yelahanka,Apartment,8942,6795,11089,2026-12-21,Magicbricks
+2025-Q3,Yelahanka,North,Yelahanka,House,10657,7026,14287,2026-12-21,Magicbricks
+2025-Q3,Yelahanka,North,Yelahanka,Plot,6594,4842,8345,2026-12-21,Magicbricks
+2025-Q3,Yelahanka New Town,North,Yelahanka,Apartment,8677,6831,10523,2026-12-21,Magicbricks
+2025-Q3,Yelahanka New Town,North,Yelahanka,House,10075,7383,12767,2026-12-21,Magicbricks
+2025-Q3,Yelahanka New Town,North,Yelahanka,Plot,6238,4626,7850,2026-12-21,Magicbricks
+2025-Q4,Bagalur,North,Jala,Apartment,9827,8163,11492,2026-12-21,Magicbricks
+2025-Q4,Bagalur,North,Jala,Plot,3385,2234,4537,2026-12-21,Magicbricks
+2025-Q4,Bagalur Main Road,North,Jala,Apartment,9974,8355,11593,2026-12-21,Magicbricks
+2025-Q4,Bagalur Main Road,North,Jala,Plot,3561,2535,4588,2026-12-21,Magicbricks
+2025-Q4,Bellary Road,North,Jala,Apartment,9775,7381,12168,2026-12-21,Magicbricks
+2025-Q4,Bellary Road,North,Jala,House,12000,8503,15497,2026-12-21,Magicbricks
+2025-Q4,Bellary Road,North,Jala,Plot,7372,5363,9380,2026-12-21,Magicbricks
+2025-Q4,Byatarayanapura,North,Yelahanka,Apartment,13687,9786,17589,2026-12-21,Magicbricks
+2025-Q4,Chikkajala,North,Jala,Plot,4671,3653,5690,2026-12-21,Magicbricks
+2025-Q4,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9214,7457,10970,2026-12-21,Magicbricks
+2025-Q4,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6721,4977,8464,2026-12-21,Magicbricks
+2025-Q4,Doddaballapur Road,North,Yelahanka,Apartment,9870,7375,12364,2026-12-21,Magicbricks
+2025-Q4,Doddaballapur Road,North,Yelahanka,House,9615,6678,12551,2026-12-21,Magicbricks
+2025-Q4,Doddaballapur Road,North,Yelahanka,Plot,4816,3516,6117,2026-12-21,Magicbricks
+2025-Q4,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3626,2622,4629,2026-12-21,Magicbricks
+2025-Q4,Hebbal,North,Kasaba (Bengaluru North),Apartment,15978,11915,20041,2026-12-21,Magicbricks
+2025-Q4,Hebbal,North,Kasaba (Bengaluru North),House,7858,5525,10191,2026-12-21,Magicbricks
+2025-Q4,Hebbal,North,Kasaba (Bengaluru North),Plot,8572,5964,11179,2026-12-21,Magicbricks
+2025-Q4,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9578,6786,12371,2026-12-21,Magicbricks
+2025-Q4,Hennur,North,Kasaba (Bengaluru North),Apartment,10086,7670,12502,2026-12-21,Magicbricks
+2025-Q4,Hennur,North,Kasaba (Bengaluru North),House,7539,5603,9474,2026-12-21,Magicbricks
+2025-Q4,Hennur,North,Kasaba (Bengaluru North),Plot,7554,5375,9732,2026-12-21,Magicbricks
+2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10460,7526,13395,2026-12-21,Magicbricks
+2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8476,6093,10858,2026-12-21,Magicbricks
+2025-Q4,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4796,3495,6096,2026-12-21,Magicbricks
+2025-Q4,Jakkur,North,Yelahanka,Apartment,10841,8125,13558,2026-12-21,Magicbricks
+2025-Q4,Jakkur,North,Yelahanka,Plot,11996,9124,14867,2026-12-21,Magicbricks
+2025-Q4,Jakkuru Layout,North,Yelahanka,Apartment,11562,8518,14605,2026-12-21,Magicbricks
+2025-Q4,Jalahalli,North-West,Yeshwanthpur,Apartment,8545,6882,10208,2026-12-21,Magicbricks
+2025-Q4,Jalahalli,North-West,Yeshwanthpur,House,5625,3974,7277,2026-12-21,Magicbricks
+2025-Q4,Jalahalli West,North-West,Yeshwanthpur,Apartment,8118,6196,10040,2026-12-21,Magicbricks
+2025-Q4,Kodigehalli,North,Yelahanka,Apartment,5978,5205,6752,2026-12-21,Magicbricks
+2025-Q4,Kodigehalli,North,Yelahanka,Plot,14976,11301,18651,2026-12-21,Magicbricks
+2025-Q4,Kogilu,North,Yelahanka,Apartment,10353,8348,12358,2026-12-21,Magicbricks
+2025-Q4,Mallasandra,North-West,Yeshwanthpur,Apartment,10696,8855,12536,2026-12-21,Magicbricks
+2025-Q4,Mathikere,North-West,Yeshwanthpur,Apartment,9744,7325,12164,2026-12-21,Magicbricks
+2025-Q4,Mathikere,North-West,Yeshwanthpur,House,15994,11508,20481,2026-12-21,Magicbricks
+2025-Q4,Mathikere,North-West,Yeshwanthpur,Plot,8769,6344,11195,2026-12-21,Magicbricks
+2025-Q4,Nagavara,North,Kasaba (Bengaluru North),Apartment,11726,8529,14922,2026-12-21,Magicbricks
+2025-Q4,Nagavara,North,Kasaba (Bengaluru North),Plot,15183,10985,19382,2026-12-21,Magicbricks
+2025-Q4,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3690,2774,4607,2026-12-21,Magicbricks
+2025-Q4,Peenya,North-West,Yeshwanthpur,Apartment,10394,7899,12889,2026-12-21,Magicbricks
+2025-Q4,Peenya,North-West,Yeshwanthpur,House,8919,6489,11350,2026-12-21,Magicbricks
+2025-Q4,Peenya,North-West,Yeshwanthpur,Plot,9657,6815,12498,2026-12-21,Magicbricks
+2025-Q4,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6313,5454,7172,2026-12-21,Magicbricks
+2025-Q4,RT Nagar,North,Kasaba (Bengaluru North),House,8783,6112,11454,2026-12-21,Magicbricks
+2025-Q4,Rachenahalli,North,Yelahanka,Apartment,11233,9243,13224,2026-12-21,Magicbricks
+2025-Q4,Rajanukunte,North,Yelahanka,Plot,3186,2324,4049,2026-12-21,Magicbricks
+2025-Q4,Sahakar Nagar,North,Yelahanka,Apartment,8807,6945,10669,2026-12-21,Magicbricks
+2025-Q4,Sahakar Nagar,North,Yelahanka,Plot,23311,17058,29565,2026-12-21,Magicbricks
+2025-Q4,Sampigehalli,North,Yelahanka,Plot,11650,9180,14121,2026-12-21,Magicbricks
+2025-Q4,Thanisandra,North,Yelahanka,Apartment,11388,8800,13977,2026-12-21,Magicbricks
+2025-Q4,Thanisandra,North,Yelahanka,House,6614,4718,8510,2026-12-21,Magicbricks
+2025-Q4,Thanisandra,North,Yelahanka,Plot,12574,9769,15378,2026-12-21,Magicbricks
+2025-Q4,Thanisandra Main Road,North,Yelahanka,Apartment,11120,8399,13840,2026-12-21,Magicbricks
+2025-Q4,Thanisandra Main Road,North,Yelahanka,House,7734,5470,9997,2026-12-21,Magicbricks
+2025-Q4,Thanisandra Main Road,North,Yelahanka,Plot,12078,9199,14958,2026-12-21,Magicbricks
+2025-Q4,Tumkur Road,North-West,Yeshwanthpur,Apartment,12047,8655,15440,2026-12-21,Magicbricks
+2025-Q4,Tumkur Road,North-West,Yeshwanthpur,House,11511,8275,14747,2026-12-21,Magicbricks
+2025-Q4,Tumkur Road,North-West,Yeshwanthpur,Plot,8855,6333,11377,2026-12-21,Magicbricks
+2025-Q4,Vidyaranyapura,North,Yelahanka,Apartment,6724,5231,8217,2026-12-21,Magicbricks
+2025-Q4,Vidyaranyapura,North,Yelahanka,House,6419,4755,8082,2026-12-21,Magicbricks
+2025-Q4,Vidyaranyapura,North,Yelahanka,Plot,9937,6972,12903,2026-12-21,Magicbricks
+2025-Q4,Yelahanka,North,Yelahanka,Apartment,9793,7356,12230,2026-12-21,Magicbricks
+2025-Q4,Yelahanka,North,Yelahanka,House,9379,6386,12372,2026-12-21,Magicbricks
+2025-Q4,Yelahanka,North,Yelahanka,Plot,7517,5346,9689,2026-12-21,Magicbricks
+2025-Q4,Yelahanka New Town,North,Yelahanka,Apartment,8845,6806,10884,2026-12-21,Magicbricks
+2025-Q4,Yelahanka New Town,North,Yelahanka,House,11191,8448,13934,2026-12-21,Magicbricks
+2025-Q4,Yelahanka New Town,North,Yelahanka,Plot,9061,6228,11894,2026-12-21,Magicbricks
+2026-Q1,Bagalur,North,Jala,Apartment,10151,8409,11892,2026-12-21,Magicbricks
+2026-Q1,Bagalur,North,Jala,Plot,3476,2516,4435,2026-12-21,Magicbricks
+2026-Q1,Bagalur Main Road,North,Jala,Apartment,10372,8535,12209,2026-12-21,Magicbricks
+2026-Q1,Bagalur Main Road,North,Jala,Plot,6889,5365,8413,2026-12-21,Magicbricks
+2026-Q1,Bellary Road,North,Jala,Apartment,9911,7553,12270,2026-12-21,Magicbricks
+2026-Q1,Bellary Road,North,Jala,House,12537,8968,16107,2026-12-21,Magicbricks
+2026-Q1,Bellary Road,North,Jala,Plot,7534,5611,9457,2026-12-21,Magicbricks
+2026-Q1,Byatarayanapura,North,Yelahanka,Apartment,16155,11709,20601,2026-12-21,Magicbricks
+2026-Q1,Chikkajala,North,Jala,Plot,5212,3585,6839,2026-12-21,Magicbricks
+2026-Q1,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9568,7772,11365,2026-12-21,Magicbricks
+2026-Q1,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,7029,5400,8657,2026-12-21,Magicbricks
+2026-Q1,Doddaballapur Road,North,Yelahanka,Apartment,10042,7529,12555,2026-12-21,Magicbricks
+2026-Q1,Doddaballapur Road,North,Yelahanka,House,10754,7514,13995,2026-12-21,Magicbricks
+2026-Q1,Doddaballapur Road,North,Yelahanka,Plot,6119,4294,7943,2026-12-21,Magicbricks
+2026-Q1,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11564,9600,13527,2026-12-21,Magicbricks
+2026-Q1,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3317,2325,4309,2026-12-21,Magicbricks
+2026-Q1,Hebbal,North,Kasaba (Bengaluru North),Apartment,16337,12270,20404,2026-12-21,Magicbricks
+2026-Q1,Hebbal,North,Kasaba (Bengaluru North),House,8890,6158,11622,2026-12-21,Magicbricks
+2026-Q1,Hebbal,North,Kasaba (Bengaluru North),Plot,7416,5575,9257,2026-12-21,Magicbricks
+2026-Q1,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9389,6896,11883,2026-12-21,Magicbricks
+2026-Q1,Hennur,North,Kasaba (Bengaluru North),Apartment,9986,7460,12513,2026-12-21,Magicbricks
+2026-Q1,Hennur,North,Kasaba (Bengaluru North),Plot,8059,6086,10033,2026-12-21,Magicbricks
+2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10687,7660,13714,2026-12-21,Magicbricks
+2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,House,8787,6459,11115,2026-12-21,Magicbricks
+2026-Q1,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4906,3730,6082,2026-12-21,Magicbricks
+2026-Q1,Jakkur,North,Yelahanka,Apartment,10907,8155,13659,2026-12-21,Magicbricks
+2026-Q1,Jakkur,North,Yelahanka,House,9460,7174,11745,2026-12-21,Magicbricks
+2026-Q1,Jakkur,North,Yelahanka,Plot,12176,9161,15192,2026-12-21,Magicbricks
+2026-Q1,Jakkuru Layout,North,Yelahanka,Apartment,13692,9324,18060,2026-12-21,Magicbricks
+2026-Q1,Jalahalli,North-West,Yeshwanthpur,Apartment,8565,6826,10304,2026-12-21,Magicbricks
+2026-Q1,Jalahalli,North-West,Yeshwanthpur,House,6348,4286,8410,2026-12-21,Magicbricks
+2026-Q1,Jalahalli,North-West,Yeshwanthpur,Plot,5379,4429,6329,2026-12-21,Magicbricks
+2026-Q1,Jalahalli West,North-West,Yeshwanthpur,Apartment,8387,6331,10443,2026-12-21,Magicbricks
+2026-Q1,Kodigehalli,North,Yelahanka,Apartment,6864,5489,8239,2026-12-21,Magicbricks
+2026-Q1,Kodigehalli,North,Yelahanka,Plot,13656,9055,18257,2026-12-21,Magicbricks
+2026-Q1,Kogilu,North,Yelahanka,Apartment,10523,8378,12668,2026-12-21,Magicbricks
+2026-Q1,Mallasandra,North-West,Yeshwanthpur,Apartment,11199,9478,12919,2026-12-21,Magicbricks
+2026-Q1,Mathikere,North-West,Yeshwanthpur,Apartment,10124,7957,12291,2026-12-21,Magicbricks
+2026-Q1,Mathikere,North-West,Yeshwanthpur,House,16502,12539,20465,2026-12-21,Magicbricks
+2026-Q1,Mathikere,North-West,Yeshwanthpur,Plot,10908,8015,13802,2026-12-21,Magicbricks
+2026-Q1,Nagavara,North,Kasaba (Bengaluru North),Apartment,12167,8875,15458,2026-12-21,Magicbricks
+2026-Q1,Nagavara,North,Kasaba (Bengaluru North),Plot,12163,7994,16332,2026-12-21,Magicbricks
+2026-Q1,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3449,2575,4324,2026-12-21,Magicbricks
+2026-Q1,Peenya,North-West,Yeshwanthpur,Apartment,10292,7789,12794,2026-12-21,Magicbricks
+2026-Q1,Peenya,North-West,Yeshwanthpur,House,9501,6868,12134,2026-12-21,Magicbricks
+2026-Q1,Peenya,North-West,Yeshwanthpur,Plot,7985,5308,10662,2026-12-21,Magicbricks
+2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6554,5214,7894,2026-12-21,Magicbricks
+2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),House,8721,6112,11329,2026-12-21,Magicbricks
+2026-Q1,RT Nagar,North,Kasaba (Bengaluru North),Plot,14181,11024,17338,2026-12-21,Magicbricks
+2026-Q1,Rachenahalli,North,Yelahanka,Apartment,11707,9553,13861,2026-12-21,Magicbricks
+2026-Q1,Rajanukunte,North,Yelahanka,Plot,3879,2904,4854,2026-12-21,Magicbricks
+2026-Q1,Sahakar Nagar,North,Yelahanka,Apartment,9334,7032,11637,2026-12-21,Magicbricks
+2026-Q1,Sahakar Nagar,North,Yelahanka,Plot,21047,16175,25920,2026-12-21,Magicbricks
+2026-Q1,Sampigehalli,North,Yelahanka,Plot,12162,9407,14917,2026-12-21,Magicbricks
+2026-Q1,Thanisandra,North,Yelahanka,Apartment,11638,8989,14288,2026-12-21,Magicbricks
+2026-Q1,Thanisandra,North,Yelahanka,House,7005,4885,9124,2026-12-21,Magicbricks
+2026-Q1,Thanisandra,North,Yelahanka,Plot,12569,9835,15303,2026-12-21,Magicbricks
+2026-Q1,Thanisandra Main Road,North,Yelahanka,Apartment,11376,8547,14205,2026-12-21,Magicbricks
+2026-Q1,Thanisandra Main Road,North,Yelahanka,House,8276,5833,10718,2026-12-21,Magicbricks
+2026-Q1,Thanisandra Main Road,North,Yelahanka,Plot,12166,9171,15160,2026-12-21,Magicbricks
+2026-Q1,Tumkur Road,North-West,Yeshwanthpur,Apartment,12073,8641,15506,2026-12-21,Magicbricks
+2026-Q1,Tumkur Road,North-West,Yeshwanthpur,House,12190,8671,15709,2026-12-21,Magicbricks
+2026-Q1,Tumkur Road,North-West,Yeshwanthpur,Plot,8615,5988,11242,2026-12-21,Magicbricks
+2026-Q1,Vidyaranyapura,North,Yelahanka,Apartment,6796,5308,8284,2026-12-21,Magicbricks
+2026-Q1,Vidyaranyapura,North,Yelahanka,House,7016,5134,8898,2026-12-21,Magicbricks
+2026-Q1,Vidyaranyapura,North,Yelahanka,Plot,8070,5928,10212,2026-12-21,Magicbricks
+2026-Q1,Yelahanka,North,Yelahanka,Apartment,9997,7489,12505,2026-12-21,Magicbricks
+2026-Q1,Yelahanka,North,Yelahanka,House,11103,7590,14615,2026-12-21,Magicbricks
+2026-Q1,Yelahanka,North,Yelahanka,Plot,8046,6250,9841,2026-12-21,Magicbricks
+2026-Q1,Yelahanka New Town,North,Yelahanka,Apartment,9447,7131,11763,2026-12-21,Magicbricks
+2026-Q1,Yelahanka New Town,North,Yelahanka,House,11276,8350,14202,2026-12-21,Magicbricks
+2026-Q1,Yelahanka New Town,North,Yelahanka,Plot,10978,8000,13955,2026-12-21,Magicbricks
+2026-Q2,Bagalur,North,Jala,Apartment,10464,8657,12270,2026-12-21,Magicbricks
+2026-Q2,Bagalur,North,Jala,Plot,3387,2751,4023,2026-12-21,Magicbricks
+2026-Q2,Bagalur Main Road,North,Jala,Apartment,10734,8627,12841,2026-12-21,Magicbricks
+2026-Q2,Bagalur Main Road,North,Jala,Plot,4962,3455,6469,2026-12-21,Magicbricks
+2026-Q2,Bellary Road,North,Jala,Apartment,9911,7550,12273,2026-12-21,Magicbricks
+2026-Q2,Bellary Road,North,Jala,House,12898,9453,16342,2026-12-21,Magicbricks
+2026-Q2,Bellary Road,North,Jala,Plot,7722,5698,9745,2026-12-21,Magicbricks
+2026-Q2,Byatarayanapura,North,Yelahanka,Apartment,16603,12097,21110,2026-12-21,Magicbricks
+2026-Q2,Chikkajala,North,Jala,Plot,6779,5328,8231,2026-12-21,Magicbricks
+2026-Q2,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9425,7709,11140,2026-12-21,Magicbricks
+2026-Q2,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,7136,5409,8862,2026-12-21,Magicbricks
+2026-Q2,Doddaballapur Road,North,Yelahanka,Apartment,9984,7510,12458,2026-12-21,Magicbricks
+2026-Q2,Doddaballapur Road,North,Yelahanka,House,11151,8088,14214,2026-12-21,Magicbricks
+2026-Q2,Doddaballapur Road,North,Yelahanka,Plot,5351,3742,6960,2026-12-21,Magicbricks
+2026-Q2,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11206,8868,13544,2026-12-21,Magicbricks
+2026-Q2,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,4249,3317,5180,2026-12-21,Magicbricks
+2026-Q2,Hebbal,North,Kasaba (Bengaluru North),Apartment,16398,12285,20512,2026-12-21,Magicbricks
+2026-Q2,Hebbal,North,Kasaba (Bengaluru North),House,8793,6209,11378,2026-12-21,Magicbricks
+2026-Q2,Hebbal,North,Kasaba (Bengaluru North),Plot,8101,5718,10485,2026-12-21,Magicbricks
+2026-Q2,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,9015,6493,11536,2026-12-21,Magicbricks
+2026-Q2,Hennur,North,Kasaba (Bengaluru North),Apartment,10003,7518,12488,2026-12-21,Magicbricks
+2026-Q2,Hennur,North,Kasaba (Bengaluru North),Plot,8155,6071,10239,2026-12-21,Magicbricks
+2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10366,7417,13316,2026-12-21,Magicbricks
+2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,House,9517,6941,12093,2026-12-21,Magicbricks
+2026-Q2,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4815,3675,5954,2026-12-21,Magicbricks
+2026-Q2,Jakkur,North,Yelahanka,Apartment,10943,8256,13631,2026-12-21,Magicbricks
+2026-Q2,Jakkur,North,Yelahanka,House,8422,5852,10992,2026-12-21,Magicbricks
+2026-Q2,Jakkur,North,Yelahanka,Plot,12204,9062,15346,2026-12-21,Magicbricks
+2026-Q2,Jakkuru Layout,North,Yelahanka,Apartment,14818,10548,19089,2026-12-21,Magicbricks
+2026-Q2,Jalahalli,North-West,Yeshwanthpur,Apartment,8728,7105,10351,2026-12-21,Magicbricks
+2026-Q2,Jalahalli,North-West,Yeshwanthpur,House,6157,4217,8096,2026-12-21,Magicbricks
+2026-Q2,Jalahalli,North-West,Yeshwanthpur,Plot,8360,6074,10645,2026-12-21,Magicbricks
+2026-Q2,Jalahalli West,North-West,Yeshwanthpur,Apartment,8651,6813,10488,2026-12-21,Magicbricks
+2026-Q2,Kodigehalli,North,Yelahanka,Apartment,6596,5294,7898,2026-12-21,Magicbricks
+2026-Q2,Kodigehalli,North,Yelahanka,Plot,15068,10648,19488,2026-12-21,Magicbricks
+2026-Q2,Kogilu,North,Yelahanka,Apartment,10738,8655,12820,2026-12-21,Magicbricks
+2026-Q2,Mallasandra,North-West,Yeshwanthpur,Apartment,10791,8855,12727,2026-12-21,Magicbricks
+2026-Q2,Mathikere,North-West,Yeshwanthpur,Apartment,9924,7919,11928,2026-12-21,Magicbricks
+2026-Q2,Mathikere,North-West,Yeshwanthpur,House,16515,12634,20397,2026-12-21,Magicbricks
+2026-Q2,Mathikere,North-West,Yeshwanthpur,Plot,9175,6722,11629,2026-12-21,Magicbricks
+2026-Q2,Nagavara,North,Kasaba (Bengaluru North),Apartment,12343,9022,15664,2026-12-21,Magicbricks
+2026-Q2,Nagavara,North,Kasaba (Bengaluru North),Plot,12886,8315,17458,2026-12-21,Magicbricks
+2026-Q2,Nelamangala,North-West,Kasaba (Nelamangala),Plot,3826,2963,4689,2026-12-21,Magicbricks
+2026-Q2,Peenya,North-West,Yeshwanthpur,Apartment,10242,7773,12710,2026-12-21,Magicbricks
+2026-Q2,Peenya,North-West,Yeshwanthpur,House,10193,7385,13000,2026-12-21,Magicbricks
+2026-Q2,Peenya,North-West,Yeshwanthpur,Plot,9894,6934,12854,2026-12-21,Magicbricks
+2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6813,5197,8429,2026-12-21,Magicbricks
+2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),House,9850,7197,12503,2026-12-21,Magicbricks
+2026-Q2,RT Nagar,North,Kasaba (Bengaluru North),Plot,14454,11106,17801,2026-12-21,Magicbricks
+2026-Q2,Rachenahalli,North,Yelahanka,Apartment,12205,9946,14465,2026-12-21,Magicbricks
+2026-Q2,Rajanukunte,North,Yelahanka,Plot,4164,3124,5204,2026-12-21,Magicbricks
+2026-Q2,Sahakar Nagar,North,Yelahanka,Apartment,9522,7160,11884,2026-12-21,Magicbricks
+2026-Q2,Sahakar Nagar,North,Yelahanka,House,22176,15275,29076,2026-12-21,Magicbricks
+2026-Q2,Sahakar Nagar,North,Yelahanka,Plot,23600,17904,29296,2026-12-21,Magicbricks
+2026-Q2,Thanisandra,North,Yelahanka,Apartment,11832,9133,14531,2026-12-21,Magicbricks
+2026-Q2,Thanisandra,North,Yelahanka,House,7813,5493,10133,2026-12-21,Magicbricks
+2026-Q2,Thanisandra,North,Yelahanka,Plot,13232,10054,16409,2026-12-21,Magicbricks
+2026-Q2,Thanisandra Main Road,North,Yelahanka,Apartment,11658,8826,14490,2026-12-21,Magicbricks
+2026-Q2,Thanisandra Main Road,North,Yelahanka,House,9100,6259,11942,2026-12-21,Magicbricks
+2026-Q2,Thanisandra Main Road,North,Yelahanka,Plot,12631,9469,15793,2026-12-21,Magicbricks
+2026-Q2,Tumkur Road,North-West,Yeshwanthpur,Apartment,11986,8524,15447,2026-12-21,Magicbricks
+2026-Q2,Tumkur Road,North-West,Yeshwanthpur,House,12941,9186,16695,2026-12-21,Magicbricks
+2026-Q2,Tumkur Road,North-West,Yeshwanthpur,Plot,9320,6648,11993,2026-12-21,Magicbricks
+2026-Q2,Vidyaranyapura,North,Yelahanka,Apartment,6998,5449,8547,2026-12-21,Magicbricks
+2026-Q2,Vidyaranyapura,North,Yelahanka,House,7538,5379,9698,2026-12-21,Magicbricks
+2026-Q2,Vidyaranyapura,North,Yelahanka,Plot,7735,5795,9676,2026-12-21,Magicbricks
+2026-Q2,Yelahanka,North,Yelahanka,Apartment,9885,7437,12333,2026-12-21,Magicbricks
+2026-Q2,Yelahanka,North,Yelahanka,House,11054,7759,14348,2026-12-21,Magicbricks
+2026-Q2,Yelahanka,North,Yelahanka,Plot,8479,6050,10909,2026-12-21,Magicbricks
+2026-Q2,Yelahanka New Town,North,Yelahanka,Apartment,9840,7515,12165,2026-12-21,Magicbricks
+2026-Q2,Yelahanka New Town,North,Yelahanka,House,12422,9618,15226,2026-12-21,Magicbricks
+2026-Q2,Yelahanka New Town,North,Yelahanka,Plot,12111,8736,15486,2026-12-21,Magicbricks
+2026-Q3,Bagalur,North,Jala,Apartment,10591,8749,12433,2026-12-21,Magicbricks
+2026-Q3,Bagalur,North,Jala,Plot,3747,2608,4886,2026-12-21,Magicbricks
+2026-Q3,Bagalur Main Road,North,Jala,Apartment,11392,9506,13278,2026-12-21,Magicbricks
+2026-Q3,Bagalur Main Road,North,Jala,Plot,6524,4933,8115,2026-12-21,Magicbricks
+2026-Q3,Bellary Road,North,Jala,Apartment,10098,7720,12475,2026-12-21,Magicbricks
+2026-Q3,Bellary Road,North,Jala,House,12066,8578,15554,2026-12-21,Magicbricks
+2026-Q3,Bellary Road,North,Jala,Plot,7501,5563,9438,2026-12-21,Magicbricks
+2026-Q3,Byatarayanapura,North,Yelahanka,Apartment,16163,11430,20895,2026-12-21,Magicbricks
+2026-Q3,Chikkajala,North,Jala,Plot,6344,4412,8275,2026-12-21,Magicbricks
+2026-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Apartment,9844,8008,11680,2026-12-21,Magicbricks
+2026-Q3,Devanahalli,Devanahalli,Kasaba (Devanahalli),Plot,6220,4591,7848,2026-12-21,Magicbricks
+2026-Q3,Doddaballapur Road,North,Yelahanka,Apartment,10114,7559,12669,2026-12-21,Magicbricks
+2026-Q3,Doddaballapur Road,North,Yelahanka,House,11434,8143,14726,2026-12-21,Magicbricks
+2026-Q3,Doddaballapur Road,North,Yelahanka,Plot,5288,3745,6831,2026-12-21,Magicbricks
+2026-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Apartment,11181,9231,13130,2026-12-21,Magicbricks
+2026-Q3,Doddaballapura,North-West,Kasaba (Doddaballapura),Plot,3729,2838,4619,2026-12-21,Magicbricks
+2026-Q3,Hebbal,North,Kasaba (Bengaluru North),Apartment,16103,11864,20343,2026-12-21,Magicbricks
+2026-Q3,Hebbal,North,Kasaba (Bengaluru North),House,6910,5064,8756,2026-12-21,Magicbricks
+2026-Q3,Hebbal,North,Kasaba (Bengaluru North),Plot,2986,2354,3618,2026-12-21,Magicbricks
+2026-Q3,Hebbal Kempapura,North,Kasaba (Bengaluru North),Apartment,8602,6870,10335,2026-12-21,Magicbricks
+2026-Q3,Hennur,North,Kasaba (Bengaluru North),Apartment,10016,7537,12494,2026-12-21,Magicbricks
+2026-Q3,Hennur,North,Kasaba (Bengaluru North),House,7807,5931,9683,2026-12-21,Magicbricks
+2026-Q3,Hennur,North,Kasaba (Bengaluru North),Plot,8145,6007,10284,2026-12-21,Magicbricks
+2026-Q3,Hesaraghatta,North-West,Hesaraghatta,Plot,1902,1439,2365,2026-12-21,Magicbricks
+2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Apartment,10509,7522,13497,2026-12-21,Magicbricks
+2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,House,9084,6430,11737,2026-12-21,Magicbricks
+2026-Q3,Hesaraghatta Main Road,North-West,Hesaraghatta,Plot,4459,3311,5608,2026-12-21,Magicbricks
+2026-Q3,Jakkur,North,Yelahanka,Apartment,10968,8310,13627,2026-12-21,Magicbricks
+2026-Q3,Jakkur,North,Yelahanka,House,8752,6050,11454,2026-12-21,Magicbricks
+2026-Q3,Jakkur,North,Yelahanka,Plot,11256,8073,14440,2026-12-21,Magicbricks
+2026-Q3,Jakkuru Layout,North,Yelahanka,Apartment,14537,10668,18405,2026-12-21,Magicbricks
+2026-Q3,Jalahalli,North-West,Yeshwanthpur,Apartment,8766,7074,10458,2026-12-21,Magicbricks
+2026-Q3,Jalahalli,North-West,Yeshwanthpur,House,6171,4358,7983,2026-12-21,Magicbricks
+2026-Q3,Jalahalli,North-West,Yeshwanthpur,Plot,5783,4586,6979,2026-12-21,Magicbricks
+2026-Q3,Jalahalli West,North-West,Yeshwanthpur,Apartment,8653,6864,10442,2026-12-21,Magicbricks
+2026-Q3,Kodigehalli,North,Yelahanka,Apartment,6811,5278,8344,2026-12-21,Magicbricks
+2026-Q3,Kodigehalli,North,Yelahanka,Plot,18342,14363,22321,2026-12-21,Magicbricks
+2026-Q3,Kogilu,North,Yelahanka,Apartment,10798,8649,12948,2026-12-21,Magicbricks
+2026-Q3,Mallasandra,North-West,Yeshwanthpur,Apartment,10865,8860,12871,2026-12-21,Magicbricks
+2026-Q3,Mathikere,North-West,Yeshwanthpur,Apartment,9794,7659,11928,2026-12-21,Magicbricks
+2026-Q3,Mathikere,North-West,Yeshwanthpur,House,14065,10405,17724,2026-12-21,Magicbricks
+2026-Q3,Mathikere,North-West,Yeshwanthpur,Plot,7751,5916,9586,2026-12-21,Magicbricks
+2026-Q3,Nagavara,North,Kasaba (Bengaluru North),Apartment,11785,8597,14972,2026-12-21,Magicbricks
+2026-Q3,Nagavara,North,Kasaba (Bengaluru North),Plot,10979,8205,13753,2026-12-21,Magicbricks
+2026-Q3,Nelamangala,North-West,Kasaba (Nelamangala),Plot,4089,3106,5072,2026-12-21,Magicbricks
+2026-Q3,Peenya,North-West,Yeshwanthpur,Apartment,10339,7843,12835,2026-12-21,Magicbricks
+2026-Q3,Peenya,North-West,Yeshwanthpur,House,9121,6432,11810,2026-12-21,Magicbricks
+2026-Q3,Peenya,North-West,Yeshwanthpur,Plot,8573,6172,10974,2026-12-21,Magicbricks
+2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),Apartment,6334,5365,7303,2026-12-21,Magicbricks
+2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),House,7091,4985,9196,2026-12-21,Magicbricks
+2026-Q3,RT Nagar,North,Kasaba (Bengaluru North),Plot,3379,2622,4136,2026-12-21,Magicbricks
+2026-Q3,Rachenahalli,North,Yelahanka,Apartment,12250,9856,14644,2026-12-21,Magicbricks
+2026-Q3,Rajanukunte,North,Yelahanka,Plot,4131,3041,5221,2026-12-21,Magicbricks
+2026-Q3,Sadahalli,Devanahalli,Kasaba (Devanahalli),Plot,7749,6254,9245,2026-12-21,Magicbricks
+2026-Q3,Sahakar Nagar,North,Yelahanka,Apartment,9068,7021,11114,2026-12-21,Magicbricks
+2026-Q3,Sahakar Nagar,North,Yelahanka,House,17070,11619,22522,2026-12-21,Magicbricks
+2026-Q3,Sahakar Nagar,North,Yelahanka,Plot,24585,19458,29711,2026-12-21,Magicbricks
+2026-Q3,Sampigehalli,North,Yelahanka,Plot,12998,10548,15449,2026-12-21,Magicbricks
+2026-Q3,Thanisandra,North,Yelahanka,Apartment,11903,9202,14605,2026-12-21,Magicbricks
+2026-Q3,Thanisandra,North,Yelahanka,House,9301,6700,11901,2026-12-21,Magicbricks
+2026-Q3,Thanisandra,North,Yelahanka,Plot,14009,10639,17379,2026-12-21,Magicbricks
+2026-Q3,Thanisandra Main Road,North,Yelahanka,Apartment,11689,8839,14539,2026-12-21,Magicbricks
+2026-Q3,Thanisandra Main Road,North,Yelahanka,House,9111,6446,11776,2026-12-21,Magicbricks
+2026-Q3,Thanisandra Main Road,North,Yelahanka,Plot,12296,9249,15342,2026-12-21,Magicbricks
+2026-Q3,Tumkur Road,North-West,Yeshwanthpur,Apartment,11967,8500,15434,2026-12-21,Magicbricks
+2026-Q3,Tumkur Road,North-West,Yeshwanthpur,House,11018,7944,14092,2026-12-21,Magicbricks
+2026-Q3,Tumkur Road,North-West,Yeshwanthpur,Plot,7619,5185,10054,2026-12-21,Magicbricks
+2026-Q3,Vidyaranyapura,North,Yelahanka,Apartment,7240,5669,8810,2026-12-21,Magicbricks
+2026-Q3,Vidyaranyapura,North,Yelahanka,House,7480,5266,9693,2026-12-21,Magicbricks
+2026-Q3,Vidyaranyapura,North,Yelahanka,Plot,8348,5875,10822,2026-12-21,Magicbricks
+2026-Q3,Yelahanka,North,Yelahanka,Apartment,10164,7583,12745,2026-12-21,Magicbricks
+2026-Q3,Yelahanka,North,Yelahanka,House,10591,7356,13825,2026-12-21,Magicbricks
+2026-Q3,Yelahanka,North,Yelahanka,Plot,8146,5875,10416,2026-12-21,Magicbricks
+2026-Q3,Yelahanka New Town,North,Yelahanka,Apartment,9468,7302,11634,2026-12-21,Magicbricks
+2026-Q3,Yelahanka New Town,North,Yelahanka,House,13999,9948,18051,2026-12-21,Magicbricks
+2026-Q3,Yelahanka New Town,North,Yelahanka,Plot,12264,9209,15318,2026-12-21,Magicbricks
